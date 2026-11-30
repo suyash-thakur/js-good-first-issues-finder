@@ -4,24 +4,20 @@ This is a list of JavaScript repositories with good first issues for newcomers t
 
 This list gets updated every day at midnight.
 
-## [arinyaho/concord](https://github.com/arinyaho/concord)
+## [sharkohark1234/redact-sensitive](https://github.com/sharkohark1234/redact-sensitive)
 
-- [review-until-approve language and effort: minor follow-ups from #409](https://github.com/arinyaho/concord/issues/408)
-- [review-until-approve: minor follow-ups from #410](https://github.com/arinyaho/concord/issues/411)
-- [CI paths filter and install docs gaps found in #436 review](https://github.com/arinyaho/concord/issues/438)
-
-## [neomjs/neo](https://github.com/neomjs/neo)
-
-- [Let a theme set the typeface of grid values and picker options](https://github.com/neomjs/neo/issues/22471)
-- [Three grid unit specs wait on fixed sleeps and fail on Windows](https://github.com/neomjs/neo/issues/22388)
-- [Responsive plugin's body orientation classes never reach the DOM](https://github.com/neomjs/neo/issues/22194)
-- [Let create-component finish without opening a preview](https://github.com/neomjs/neo/issues/22251)
+- [good first issue: Redact Square access token](https://github.com/sharkohark1234/redact-sensitive/issues/94)
+- [good first issue: Redact New Relic user API key](https://github.com/sharkohark1234/redact-sensitive/issues/95)
+- [good first issue: Redact Postman API key](https://github.com/sharkohark1234/redact-sensitive/issues/90)
+- [good first issue: Redact Brevo API key](https://github.com/sharkohark1234/redact-sensitive/issues/89)
+- [good first issue: Add a browser usage example](https://github.com/sharkohark1234/redact-sensitive/issues/2)
 
 ## [TanbirRamim/open-source-radar](https://github.com/TanbirRamim/open-source-radar)
 
-- [Translate chapter 6 (rules before you start) to Arabic](https://github.com/TanbirRamim/open-source-radar/issues/558)
+- [Translate chapter 6 (rules before you start) to Polish](https://github.com/TanbirRamim/open-source-radar/issues/577)
 - [Translate the FAQ to Hindi](https://github.com/TanbirRamim/open-source-radar/issues/556)
-- [Translate chapter 9 (keep going) to Bengali](https://github.com/TanbirRamim/open-source-radar/issues/523)
+- [Translate chapter 9 (keep going) to Italian](https://github.com/TanbirRamim/open-source-radar/issues/489)
+- [Translate chapter 6 (rules before you start) to Arabic](https://github.com/TanbirRamim/open-source-radar/issues/558)
 - [Translate chapter 5 (first pull request) to Vietnamese](https://github.com/TanbirRamim/open-source-radar/issues/538)
 - [Translate chapter 5 (first pull request) to Arabic](https://github.com/TanbirRamim/open-source-radar/issues/537)
 - [Translate chapter 5 (first pull request) to Polish](https://github.com/TanbirRamim/open-source-radar/issues/521)
@@ -29,10 +25,209 @@ This list gets updated every day at midnight.
 - [Translate chapter 2 (setup) to Hindi](https://github.com/TanbirRamim/open-source-radar/issues/220)
 - [Translate the FAQ to Bengali](https://github.com/TanbirRamim/open-source-radar/issues/508)
 - [Translate chapter 5 (first pull request) to Bengali](https://github.com/TanbirRamim/open-source-radar/issues/375)
-- [Translate chapter 9 (keep going) to Italian](https://github.com/TanbirRamim/open-source-radar/issues/489)
 - [Translate chapter 1 (why contribute) to Bengali](https://github.com/TanbirRamim/open-source-radar/issues/341)
 - [Translate chapter 8 (reviews) to Bengali](https://github.com/TanbirRamim/open-source-radar/issues/410)
 - [Start the Ukrainian guide: translate chapter 1](https://github.com/TanbirRamim/open-source-radar/issues/383)
+
+## [meshery/meshery.io](https://github.com/meshery/meshery.io)
+
+- [Touch interactions provide no visual feedback on Catalog cards in mobile view](https://github.com/meshery/meshery.io/issues/2797)
+- [Fix Button Text Visibility and Contrast in Mailing List Cards on the MLH Page](https://github.com/meshery/meshery.io/issues/3260)
+- [Fix Desktop Navigation Dropdown Background Styling in Light Mode](https://github.com/meshery/meshery.io/issues/3278)
+- [Fix Button Styling and Contrast for Relationship Type Tabs](https://github.com/meshery/meshery.io/issues/3257)
+- [Website: Consolidate duplicative and unused CSS](https://github.com/meshery/meshery.io/issues/896)
+- [[Bug] Copy Button Flickering on Hover](https://github.com/meshery/meshery.io/issues/2903)
+
+## [seuthootDev/github-readme-insight-terminal-ascii](https://github.com/seuthootDev/github-readme-insight-terminal-ascii)
+
+- [docs: show how to switch cards with dark/light mode using <picture>](https://github.com/seuthootDev/github-readme-insight-terminal-ascii/issues/26)
+- [git-log: let users exclude repositories (exclude=repo1,repo2)](https://github.com/seuthootDev/github-readme-insight-terminal-ascii/issues/24)
+- [CLI: render any card type, not just the contribution graph](https://github.com/seuthootDev/github-readme-insight-terminal-ascii/issues/3)
+
+## [CircuitVerse/CircuitVerse](https://github.com/CircuitVerse/CircuitVerse)
+
+- [The Welcome Email has broken UI elements](https://github.com/CircuitVerse/CircuitVerse/issues/5984)
+- [feat: pagination for notifications](https://github.com/CircuitVerse/CircuitVerse/issues/3329)
+- [UI Improvements for Group Page Layout & Styling](https://github.com/CircuitVerse/CircuitVerse/issues/5369)
+- [align `view` button with project title in projects list](https://github.com/CircuitVerse/CircuitVerse/issues/4107)
+- [🐞 Bug Ui Alignment under the Assignment section](https://github.com/CircuitVerse/CircuitVerse/issues/5541)
+- [Migrate Pagination To View Component](https://github.com/CircuitVerse/CircuitVerse/issues/5827)
+- [🐞 Bug: 'Getting Started' dropdown does not close when clicked again](https://github.com/CircuitVerse/CircuitVerse/issues/7332)
+- [Checked option is not aligned properly in firefox](https://github.com/CircuitVerse/CircuitVerse/issues/2870)
+
+## [layer5io/layer5](https://github.com/layer5io/layer5)
+
+- [Fix Repeated State Updates in DeployServiceMesh Progress Component](https://github.com/layer5io/layer5/issues/8416)
+- [[Screenshots] Cloudevents under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4869)
+- [[SEO] First Contentful Paint (FCP): gatsby-plugin-webpack-bundle-analyser-v2](https://github.com/layer5io/layer5/issues/6449)
+- [[UI]: Unwanted border and incorrect Layer5 logo color in “Join the Conversation” box](https://github.com/layer5io/layer5/issues/7958)
+- [Community Membership paragraph alignment issue](https://github.com/layer5io/layer5/issues/8085)
+- [Enhance or replace the "Star the Repo" button](https://github.com/layer5io/layer5/issues/7859)
+- [[Screenshots] Fabedge under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/5330)
+- [Relocate partner logos to appropriate directory in static folder.](https://github.com/layer5io/layer5/issues/7256)
+
+## [sabirhusseinbalal/sabirhusseinbalal.github.io](https://github.com/sabirhusseinbalal/sabirhusseinbalal.github.io)
+
+- [Tic-Tac-Toe: “Already Filled!” hides whose turn it is](https://github.com/sabirhusseinbalal/sabirhusseinbalal.github.io/issues/13)
+- [Tic-Tac-Toe: board overflows on small phones](https://github.com/sabirhusseinbalal/sabirhusseinbalal.github.io/issues/14)
+- [Guess Number: layout breaks on phones](https://github.com/sabirhusseinbalal/sabirhusseinbalal.github.io/issues/15)
+- [Game idea: Rock Paper Scissors](https://github.com/sabirhusseinbalal/sabirhusseinbalal.github.io/issues/9)
+- [Game idea: Memory Card Game](https://github.com/sabirhusseinbalal/sabirhusseinbalal.github.io/issues/10)
+- [Game idea: Reaction Speed Test](https://github.com/sabirhusseinbalal/sabirhusseinbalal.github.io/issues/11)
+- [Game idea: Simple Quiz](https://github.com/sabirhusseinbalal/sabirhusseinbalal.github.io/issues/12)
+
+## [alejandro-publius/cowboys-vs-wizards](https://github.com/alejandro-publius/cowboys-vs-wizards)
+
+- [Try the game on a real phone and in Safari](https://github.com/alejandro-publius/cowboys-vs-wizards/issues/21)
+- [Play the game cold and write down what confused you (do this first)](https://github.com/alejandro-publius/cowboys-vs-wizards/issues/19)
+
+## [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin)
+
+- [Windows: Task Manager shows processes as the marketing tagline instead of "Munder Difflin"](https://github.com/HarnessMD/munder-difflin/issues/215)
+- [Add support for new CLI agents](https://github.com/HarnessMD/munder-difflin/issues/104)
+- [macOS: installer window cannot be moved and the submit button falls off-screen on short displays](https://github.com/HarnessMD/munder-difflin/issues/305)
+
+## [c-w-z/commit-decision-record](https://github.com/c-w-z/commit-decision-record)
+
+- [Reuse GitHub's default labels during template setup](https://github.com/c-w-z/commit-decision-record/issues/33)
+- [Document optional branch deletion after pull request merges](https://github.com/c-w-z/commit-decision-record/issues/22)
+- [Markdown link check fails in a local repository without a Git remote](https://github.com/c-w-z/commit-decision-record/issues/20)
+
+## [Lennonhaha/fibemate](https://github.com/Lennonhaha/fibemate)
+
+- [[Docs] randombytes.h calls itself a stub but is the real OS-backed RNG](https://github.com/Lennonhaha/fibemate/issues/345)
+- [build: pin npm, pip and image layers by hash (Pinned-Dependencies 8/10)](https://github.com/Lennonhaha/fibemate/issues/297)
+- [test(fml-dsa): cover ACVP sigGen/sigVer through the public API](https://github.com/Lennonhaha/fibemate/issues/296)
+- [docs(doc-index): 更正 #256 的断言（生成器其实存在），并附编码扫描结论](https://github.com/Lennonhaha/fibemate/issues/257)
+
+## [Indicaza/holdfast](https://github.com/Indicaza/holdfast)
+
+- [[Good first issue] Add sanitized product screenshots to the README](https://github.com/Indicaza/holdfast/issues/133)
+- [[Good first issue] Add a friendly local persona chooser for development](https://github.com/Indicaza/holdfast/issues/135)
+
+## [Dharma-09/dockly](https://github.com/Dharma-09/dockly)
+
+- [Template: Gaming (Discord, Steam, GPU and CPU, push-to-talk)](https://github.com/Dharma-09/dockly/issues/5)
+- [Widget: world clocks (2 or 3 time zones)](https://github.com/Dharma-09/dockly/issues/1)
+
+## [DivyashreeR008/Open-Agents](https://github.com/DivyashreeR008/Open-Agents)
+
+- [[NSoC 2026] There is no index page that lists every agent](https://github.com/DivyashreeR008/Open-Agents/issues/261)
+- [[NSoC 2026] There is no obvious way to clear an active search](https://github.com/DivyashreeR008/Open-Agents/issues/247)
+- [[NSoC 2026] Loading the Gemini model list overrides the model the user picked](https://github.com/DivyashreeR008/Open-Agents/issues/17)
+- [[NSoC 2026] Switching provider discards the API key the user just typed](https://github.com/DivyashreeR008/Open-Agents/issues/16)
+- [[NSoC 2026] Marketplace publish collects a readme that is never shown](https://github.com/DivyashreeR008/Open-Agents/issues/134)
+- [[NSoC 2026] Navigating away from Settings silently discards unsaved edits](https://github.com/DivyashreeR008/Open-Agents/issues/216)
+- [[NSoC 2026] Workflow builder silently drops preselected agents](https://github.com/DivyashreeR008/Open-Agents/issues/130)
+- [[NSoC 2026] Truncated model output is presented as complete](https://github.com/DivyashreeR008/Open-Agents/issues/34)
+- [[NSoC 2026] Retention differs between lists with no explanation](https://github.com/DivyashreeR008/Open-Agents/issues/279)
+- [[NSoC 2026] There is no way to stumble onto agents outside the usual categories](https://github.com/DivyashreeR008/Open-Agents/issues/256)
+- [[NSoC 2026] The app never shows how much of its storage budget is in use](https://github.com/DivyashreeR008/Open-Agents/issues/264)
+- [[NSoC 2026] Searches are not remembered, so the same hunt repeats every visit](https://github.com/DivyashreeR008/Open-Agents/issues/258)
+- [[NSoC 2026] Imported drafts accumulate with no cap](https://github.com/DivyashreeR008/Open-Agents/issues/271)
+- [[NSoC 2026] Pricing information carries no date or source](https://github.com/DivyashreeR008/Open-Agents/issues/301)
+- [[NSoC 2026] The catalogue cannot be browsed in alphabetical order](https://github.com/DivyashreeR008/Open-Agents/issues/244)
+- [[NSoC 2026] Output toolbar clips its actions on narrow screens](https://github.com/DivyashreeR008/Open-Agents/issues/23)
+- [[NSoC 2026] Copied outputs stay on the system clipboard indefinitely](https://github.com/DivyashreeR008/Open-Agents/issues/312)
+- [[NSoC 2026] Theme and preference persistence have no tests](https://github.com/DivyashreeR008/Open-Agents/issues/371)
+- [[NSoC 2026] Long runs give no sense of elapsed time or progress](https://github.com/DivyashreeR008/Open-Agents/issues/338)
+- [[NSoC 2026] Route chunks are never prefetched, so first visits sit on a spinner](https://github.com/DivyashreeR008/Open-Agents/issues/331)
+- [[NSoC 2026] The feedback page offers no route for reporting security problems privately](https://github.com/DivyashreeR008/Open-Agents/issues/317)
+- [[NSoC 2026] Charts and the activity heatmap have no legend](https://github.com/DivyashreeR008/Open-Agents/issues/296)
+- [[NSoC 2026] Text visibly reflows when the web font swaps in](https://github.com/DivyashreeR008/Open-Agents/issues/323)
+- [[NSoC 2026] Fast loads flash a spinner before any content](https://github.com/DivyashreeR008/Open-Agents/issues/336)
+- [[NSoC 2026] First-time banner promises key persistence the app does not provide](https://github.com/DivyashreeR008/Open-Agents/issues/43)
+- [[NSoC 2026] Row actions are invisible on touch devices and for keyboard users](https://github.com/DivyashreeR008/Open-Agents/issues/11)
+- [[NSoC 2026] Prompt history copy indicator is tracked but never shown](https://github.com/DivyashreeR008/Open-Agents/issues/12)
+- [[NSoC 2026] Prompt history caps by count, not by size](https://github.com/DivyashreeR008/Open-Agents/issues/278)
+- [[NSoC 2026] Marketplace notices are invisible to screen readers](https://github.com/DivyashreeR008/Open-Agents/issues/229)
+- [[NSoC 2026] Collection deletion outcomes are discarded](https://github.com/DivyashreeR008/Open-Agents/issues/147)
+- [[NSoC 2026] A custom collection can duplicate the built-in collection name](https://github.com/DivyashreeR008/Open-Agents/issues/143)
+- [[NSoC 2026] Removing an agent from a collection always reports success](https://github.com/DivyashreeR008/Open-Agents/issues/142)
+- [[NSoC 2026] Marketplace search ignores authors and descriptions](https://github.com/DivyashreeR008/Open-Agents/issues/140)
+- [[NSoC 2026] Marketplace tags are stored without removing duplicates](https://github.com/DivyashreeR008/Open-Agents/issues/137)
+- [[NSoC 2026] Wizard match tiers render in the same style](https://github.com/DivyashreeR008/Open-Agents/issues/127)
+- [[NSoC 2026] Generated suite lists show raw slugs instead of agent names](https://github.com/DivyashreeR008/Open-Agents/issues/126)
+- [[NSoC 2026] Every suite generation failure shows the same generic message](https://github.com/DivyashreeR008/Open-Agents/issues/124)
+- [[NSoC 2026] Generating a suite does nothing when no key is set, including on Enter](https://github.com/DivyashreeR008/Open-Agents/issues/123)
+- [[NSoC 2026] Model analysis is impossible for one supported provider](https://github.com/DivyashreeR008/Open-Agents/issues/119)
+- [[NSoC 2026] Analytics time range buttons do not announce which option is active](https://github.com/DivyashreeR008/Open-Agents/issues/115)
+- [[NSoC 2026] Clearing run history leaves a usage trace behind in analytics](https://github.com/DivyashreeR008/Open-Agents/issues/114)
+- [[NSoC 2026] Damaged automation storage can break the automations pages outright](https://github.com/DivyashreeR008/Open-Agents/issues/108)
+- [[NSoC 2026] Automation detail tabs do not behave like tabs](https://github.com/DivyashreeR008/Open-Agents/issues/101)
+- [[NSoC 2026] Automation success rate shows a perfect score before anything has run](https://github.com/DivyashreeR008/Open-Agents/issues/100)
+- [[NSoC 2026] The scheduling email field has no accessible name](https://github.com/DivyashreeR008/Open-Agents/issues/98)
+- [[NSoC 2026] Notification emails are marked delivered without being checked](https://github.com/DivyashreeR008/Open-Agents/issues/95)
+- [[NSoC 2026] The workflow agent picker cannot be dismissed without choosing an agent](https://github.com/DivyashreeR008/Open-Agents/issues/83)
+- [[NSoC 2026] Open dialogs do not stop the page behind them from scrolling](https://github.com/DivyashreeR008/Open-Agents/issues/72)
+- [[NSoC 2026] Battle winner screen navigates while rendering](https://github.com/DivyashreeR008/Open-Agents/issues/69)
+- [[NSoC 2026] Battle setup marks every key field as required when one is enough](https://github.com/DivyashreeR008/Open-Agents/issues/68)
+- [[NSoC 2026] Battle setup ignores API keys saved elsewhere in the app](https://github.com/DivyashreeR008/Open-Agents/issues/67)
+- [[NSoC 2026] Back control on legal pages can do nothing](https://github.com/DivyashreeR008/Open-Agents/issues/63)
+- [[NSoC 2026] About page copy misstates catalogue numbers and points at a placeholder repo](https://github.com/DivyashreeR008/Open-Agents/issues/61)
+- [[NSoC 2026] Battle navigation labels are nearly invisible in the light theme](https://github.com/DivyashreeR008/Open-Agents/issues/60)
+- [[NSoC 2026] About page text disappears in the light theme](https://github.com/DivyashreeR008/Open-Agents/issues/59)
+- [[NSoC 2026] Shortcut help list omits available bindings](https://github.com/DivyashreeR008/Open-Agents/issues/57)
+- [[NSoC 2026] Session spend popup cannot be dismissed by keyboard](https://github.com/DivyashreeR008/Open-Agents/issues/49)
+- [[NSoC 2026] Sidebar agent totals do not match the filtered catalogue](https://github.com/DivyashreeR008/Open-Agents/issues/46)
+- [[NSoC 2026] Agent load failures look exactly like an empty catalogue](https://github.com/DivyashreeR008/Open-Agents/issues/44)
+- [[NSoC 2026] Corrupted recent-agents storage crashes the catalogue pages](https://github.com/DivyashreeR008/Open-Agents/issues/42)
+- [[NSoC 2026] Clearing filters does not leave the active collection](https://github.com/DivyashreeR008/Open-Agents/issues/41)
+- [[NSoC 2026] Cancelled batch runs leave rows stuck in a running state](https://github.com/DivyashreeR008/Open-Agents/issues/32)
+- [[NSoC 2026] Floating helper controls overlap each other in the corner](https://github.com/DivyashreeR008/Open-Agents/issues/31)
+- [[NSoC 2026] Status colors cannot distinguish finished from failed](https://github.com/DivyashreeR008/Open-Agents/issues/28)
+- [[NSoC 2026] Voice input fails silently when unavailable or blocked](https://github.com/DivyashreeR008/Open-Agents/issues/21)
+- [[NSoC 2026] Warning and error cards are visually identical](https://github.com/DivyashreeR008/Open-Agents/issues/19)
+- [[NSoC 2026] API key help is reachable only with a mouse](https://github.com/DivyashreeR008/Open-Agents/issues/18)
+- [[NSoC 2026] Small adjacent controls are easy to hit by mistake](https://github.com/DivyashreeR008/Open-Agents/issues/347)
+- [[NSoC 2026] Damaged favorites data breaks the catalogue and home page](https://github.com/DivyashreeR008/Open-Agents/issues/153)
+- [[NSoC 2026] Failed runs are never recorded in history](https://github.com/DivyashreeR008/Open-Agents/issues/157)
+- [[NSoC 2026] The auto-label step marks every new issue for triage](https://github.com/DivyashreeR008/Open-Agents/issues/388)
+- [[NSoC 2026] Saved keys that have gone unused for months are never flagged](https://github.com/DivyashreeR008/Open-Agents/issues/320)
+- [[NSoC 2026] Prompt history entries cannot be deleted one at a time](https://github.com/DivyashreeR008/Open-Agents/issues/318)
+- [[NSoC 2026] The average runs per day figure divides only by days that had runs](https://github.com/DivyashreeR008/Open-Agents/issues/286)
+- [[NSoC 2026] There is no backup reminder or workspace health check](https://github.com/DivyashreeR008/Open-Agents/issues/276)
+- [[NSoC 2026] Nothing warns that storage is nearly full before writes fail](https://github.com/DivyashreeR008/Open-Agents/issues/269)
+- [[NSoC 2026] Storage entries from earlier versions are never cleaned up](https://github.com/DivyashreeR008/Open-Agents/issues/266)
+- [[NSoC 2026] Category sizes are invisible until a filter is applied](https://github.com/DivyashreeR008/Open-Agents/issues/254)
+- [[NSoC 2026] Package metadata is missing for a project that already has a license](https://github.com/DivyashreeR008/Open-Agents/issues/192)
+- [[NSoC 2026] The project has no linting anywhere despite disable comments](https://github.com/DivyashreeR008/Open-Agents/issues/183)
+- [[NSoC 2026] Batch exports describe unfinished items as pending](https://github.com/DivyashreeR008/Open-Agents/issues/169)
+- [[NSoC 2026] Spreadsheet exports open with garbled text in common spreadsheet apps](https://github.com/DivyashreeR008/Open-Agents/issues/168)
+- [[NSoC 2026] Favoriting fails silently when storage rejects the write](https://github.com/DivyashreeR008/Open-Agents/issues/154)
+- [[NSoC 2026] Star display prefers the viewer's own vote over the average](https://github.com/DivyashreeR008/Open-Agents/issues/138)
+- [[NSoC 2026] A chosen model outside a hardcoded list is silently replaced](https://github.com/DivyashreeR008/Open-Agents/issues/120)
+- [[NSoC 2026] Invalid-key errors lose their explanation in some flows](https://github.com/DivyashreeR008/Open-Agents/issues/118)
+- [[NSoC 2026] The automations page reloads stored data every five seconds forever](https://github.com/DivyashreeR008/Open-Agents/issues/111)
+- [[NSoC 2026] Automation actions use blocking browser dialogs instead of in-app feedback](https://github.com/DivyashreeR008/Open-Agents/issues/99)
+- [[NSoC 2026] Model output is inserted into notification emails as raw markup](https://github.com/DivyashreeR008/Open-Agents/issues/96)
+- [[NSoC 2026] Execution tracing is built but never captured for any run](https://github.com/DivyashreeR008/Open-Agents/issues/91)
+- [[NSoC 2026] Workflow import parsing documents a data shape it never returns](https://github.com/DivyashreeR008/Open-Agents/issues/90)
+- [[NSoC 2026] Spreadsheet exports allow formulas to execute from model output](https://github.com/DivyashreeR008/Open-Agents/issues/89)
+- [[NSoC 2026] Downloaded files can fail because links are released too early](https://github.com/DivyashreeR008/Open-Agents/issues/88)
+- [[NSoC 2026] Workflow load errors show developer setup instructions](https://github.com/DivyashreeR008/Open-Agents/issues/85)
+- [[NSoC 2026] Workflows that mix providers fail with an invalid key error](https://github.com/DivyashreeR008/Open-Agents/issues/79)
+- [[NSoC 2026] Escape in the collection picker discards the typed filter text](https://github.com/DivyashreeR008/Open-Agents/issues/74)
+- [[NSoC 2026] Completed battle comparisons disappear on refresh](https://github.com/DivyashreeR008/Open-Agents/issues/71)
+- [[NSoC 2026] Unknown agent links bounce silently back to the catalogue](https://github.com/DivyashreeR008/Open-Agents/issues/53)
+- [[NSoC 2026] Global search shortcut focuses the field unreliably](https://github.com/DivyashreeR008/Open-Agents/issues/50)
+- [[NSoC 2026] Keyboard shortcuts fire while typing in text fields and selects](https://github.com/DivyashreeR008/Open-Agents/issues/40)
+
+## [neomjs/neo](https://github.com/neomjs/neo)
+
+- [Run the PR baseline guards locally with one command](https://github.com/neomjs/neo/issues/22862)
+- [Responsive plugin's body orientation classes never reach the DOM](https://github.com/neomjs/neo/issues/22194)
+- [DOM listener delegates cannot match a compound selector](https://github.com/neomjs/neo/issues/22864)
+- [Four grid e2e specs sleep 25 s without naming what they wait for](https://github.com/neomjs/neo/issues/22863)
+- [Three grid unit specs wait on fixed sleeps and fail on Windows](https://github.com/neomjs/neo/issues/22388)
+- [Let create-component finish without opening a preview](https://github.com/neomjs/neo/issues/22251)
+
+## [NextCommunity/NextCommunity.github.io](https://github.com/NextCommunity/NextCommunity.github.io/pull/688)
+
+- [Fix/space invaders 329](https://github.com/NextCommunity/NextCommunity.github.io/pull/688)
+- [Super Linter: [WARN] Failed to call GitHub API](https://github.com/NextCommunity/NextCommunity.github.io/issues/369)
+- [Update and create new profile for Ali](https://github.com/NextCommunity/NextCommunity.github.io/issues/689)
+- [fix: add favicon to resolve 404 on /favicon.ico (Closes #134)](https://github.com/NextCommunity/NextCommunity.github.io/pull/633)
 
 ## [Rohan-Shridhar/gridcraft](https://github.com/Rohan-Shridhar/gridcraft)
 
@@ -49,287 +244,31 @@ This list gets updated every day at midnight.
 - [Fix broken code fence in CONTRIBUTING.md](https://github.com/Rohan-Shridhar/gridcraft/issues/210)
 - [Remove unused @octokit/rest dependency](https://github.com/Rohan-Shridhar/gridcraft/issues/209)
 
-## [WeWorker/WeWorker](https://github.com/WeWorker/WeWorker)
-
-- [[Docs]: 完善首次提交 Adapter 的贡献检查清单](https://github.com/WeWorker/WeWorker/issues/261)
-- [[Feature]: 增加 README、官网与 Release 下载链接一致性测试](https://github.com/WeWorker/WeWorker/issues/260)
-- [[Feature]: 改善官网键盘导航、焦点样式和无障碍标签](https://github.com/WeWorker/WeWorker/issues/259)
-- [[Docs]: 为 5 个常用 Adapter 补充公开使用示例](https://github.com/WeWorker/WeWorker/issues/258)
-- [[Docs]: 补充 Windows/macOS 安装包 SHA-256 校验教程](https://github.com/WeWorker/WeWorker/issues/257)
-
-## [nusmodifications/nusmods](https://github.com/nusmodifications/nusmods)
-
-- [Replace Enzyme with React Testing Library](https://github.com/nusmodifications/nusmods/issues/3033)
-
-## [Liangebra/leanduet](https://github.com/Liangebra/leanduet)
-
-- [[Good first issue] Contribute a human-reviewed aligned proof example](https://github.com/Liangebra/leanduet/issues/2)
-- [[Good first issue] Improve math rendering without inventing semantics](https://github.com/Liangebra/leanduet/issues/3)
-
-## [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)
-
-- [Add --help to scripts/fp-measure.js](https://github.com/conorbronsdon/avoid-ai-writing/issues/468)
-- [Reject unknown flags in scripts/self-scan.js so a typo cannot skip --check](https://github.com/conorbronsdon/avoid-ai-writing/issues/467)
-- [Add RFC 3986 as one documentation-corpus source](https://github.com/conorbronsdon/avoid-ai-writing/issues/470)
-- [Add RFC 2119 as one documentation-corpus source](https://github.com/conorbronsdon/avoid-ai-writing/issues/469)
-- [Fix the README links in the bundled copies of detector/CATEGORIES.md](https://github.com/conorbronsdon/avoid-ai-writing/issues/466)
-- [Update the CONTRIBUTING.md note on LEGACY_UNCOVERED_TYPES now that the list is empty](https://github.com/conorbronsdon/avoid-ai-writing/issues/464)
-
-## [nextcloud/tables](https://github.com/nextcloud/tables)
-
-- [Autoselect the only dropdown option for required fields](https://github.com/nextcloud/tables/issues/3296)
-- [Inline editing of a "Short text" (TextLine) cell crashes with a JS error](https://github.com/nextcloud/tables/issues/3012)
-- [create new empty row](https://github.com/nextcloud/tables/issues/2396)
-
-## [vercel/next.js](https://github.com/vercel/next.js)
-
-- [Parameter on `AppType` is used incorrectly](https://github.com/vercel/next.js/issues/42846)
-- [`@next/next/no-html-link-for-pages` rule does not work with `pageExtensions`](https://github.com/vercel/next.js/issues/53473)
-- [Inconsistent Error Messaging / Handling in getStaticPaths](https://github.com/vercel/next.js/issues/41281)
-
-## [layer5io/docs](https://github.com/layer5io/docs)
-
-- [[Bug] Image not rendering correctly](https://github.com/layer5io/docs/issues/1207)
-- [[Docs] Convert Static Image to Meshery Design - 4](https://github.com/layer5io/docs/issues/794)
-- [[Docs] Convert Static Image to Meshery Design - 3](https://github.com/layer5io/docs/issues/793)
-- [Screen capture includes Grammarly](https://github.com/layer5io/docs/issues/543)
-
-## [zshebjtzs/tree-grow-game](https://github.com/zshebjtzs/tree-grow-game)
-
-- [【长期维护 / 设计研究】跳过回合、龟壳防守与博弈平衡性](https://github.com/zshebjtzs/tree-grow-game/issues/24)
-- [【长期维护 / 多模式设计】经典模式、战役模式与快速模式](https://github.com/zshebjtzs/tree-grow-game/issues/25)
-
-## [nextcloud/serverinfo](https://github.com/nextcloud/serverinfo)
-
-- [Title: PostgreSQL performance warning: 948,750 dead tuples after upgrading to Nextcloud 35.0.2 (AIO 15.0.2 Beta)](https://github.com/nextcloud/serverinfo/issues/1266)
-
-## [nextcloud/spreed](https://github.com/nextcloud/spreed)
-
-- [Chats with pinned messages have their avatar misplaced](https://github.com/nextcloud/spreed/issues/20498)
-- [Action for clicking user in list](https://github.com/nextcloud/spreed/issues/1803)
-- [UI: Clicking a file in the upload dialogue removes it](https://github.com/nextcloud/spreed/issues/7544)
-- [Limit to groups in federated target server breaks federation](https://github.com/nextcloud/spreed/issues/12429)
-
-## [laaielichter/godotwright-gameoptimizer](https://github.com/laaielichter/godotwright-gameoptimizer)
-
-- [A number option given text becomes `NaN` on the CLI (`textures --limit abc` lists nothing, `--cell-size abc` says "got NaN")](https://github.com/laaielichter/godotwright-gameoptimizer/issues/26)
-- [`fix ranges --pixels -3` gives every object, the ground too, a 30 m visibility range, and `--pixels 0` sets none](https://github.com/laaielichter/godotwright-gameoptimizer/issues/25)
-- [`explain <unknown topic>` prints a JSON object and exits 0 instead of an error that lists the topics](https://github.com/laaielichter/godotwright-gameoptimizer/issues/4)
-- [Translate the README into your language](https://github.com/laaielichter/godotwright-gameoptimizer/issues/9)
-- [Move the GitHub Actions to their Node 24 versions](https://github.com/laaielichter/godotwright-gameoptimizer/issues/8)
-- [`<command> --help` should print the options of that command](https://github.com/laaielichter/godotwright-gameoptimizer/issues/7)
-
-## [sharkohark1234/redact-sensitive](https://github.com/sharkohark1234/redact-sensitive)
-
-- [good first issue: Redact Twilio API keys (SK...)](https://github.com/sharkohark1234/redact-sensitive/issues/45)
-- [good first issue: Redact SendGrid API keys (SG....)](https://github.com/sharkohark1234/redact-sensitive/issues/43)
-- [good first issue: Redact Telegram bot tokens](https://github.com/sharkohark1234/redact-sensitive/issues/42)
-- [good first issue: Add a browser usage example](https://github.com/sharkohark1234/redact-sensitive/issues/2)
-
-## [nextcloud/talk-desktop](https://github.com/nextcloud/talk-desktop)
-
-- [Opening and minimizing the APP by clicking the icon in the system tray](https://github.com/nextcloud/talk-desktop/issues/2062)
-
-## [chrisriv10/Soterios](https://github.com/chrisriv10/Soterios)
-
-- [Add Dependabot updates for npm, GitHub Actions, and Rust dependencies](https://github.com/chrisriv10/Soterios/issues/129)
-
-## [c-w-z/commit-decision-record](https://github.com/c-w-z/commit-decision-record)
-
-- [Reuse GitHub's default labels during template setup](https://github.com/c-w-z/commit-decision-record/issues/33)
-- [Document optional branch deletion after pull request merges](https://github.com/c-w-z/commit-decision-record/issues/22)
-- [Markdown link check fails in a local repository without a Git remote](https://github.com/c-w-z/commit-decision-record/issues/20)
-
-## [Greenstand/treetracker-web-map-client](https://github.com/Greenstand/treetracker-web-map-client)
-
-- [A malformed bounds value in the URL gives an unhandled "Invalid LatLng object"](https://github.com/Greenstand/treetracker-web-map-client/issues/1879)
-- [Route change handlers in _app.js pile up and run many times per navigation](https://github.com/Greenstand/treetracker-web-map-client/issues/1881)
-- [Old ?wallet= links do not redirect when the wallet name has a dot or a hyphen](https://github.com/Greenstand/treetracker-web-map-client/issues/1880)
-- [Page load error shows grey placeholders that never fill](https://github.com/Greenstand/treetracker-web-map-client/issues/1883)
-- [Featured card on /top shows an empty circle and no name when data is missing](https://github.com/Greenstand/treetracker-web-map-client/issues/1885)
-- [Mobile menu does not close on Escape or on a tap outside the menu](https://github.com/Greenstand/treetracker-web-map-client/issues/1882)
-- [Each touch on the mobile drawer logs the console error "touch start"](https://github.com/Greenstand/treetracker-web-map-client/issues/1878)
-- [Organization page on a phone shows today's date as "Organization since"](https://github.com/Greenstand/treetracker-web-map-client/issues/1876)
-- [The 404 page uses Arial and not the theme fonts](https://github.com/Greenstand/treetracker-web-map-client/issues/1884)
-- [The drawer holder is missing in this case](https://github.com/Greenstand/treetracker-web-map-client/issues/1390)
-- [Server log prints the whole axios error object for each failed API request](https://github.com/Greenstand/treetracker-web-map-client/issues/1877)
-
-## [sonukapoor/warpdom](https://github.com/sonukapoor/warpdom)
-
-- [compare: fallback glob matcher edge cases (escaped brackets, dot-eligible tokens) and a lookup map (from #212 review)](https://github.com/sonukapoor/warpdom/issues/214)
-- [compare: Jest environment comments after the first 8 KB of a file are missed](https://github.com/sonukapoor/warpdom/issues/213)
-
-## [conn3xorg/web](https://github.com/conn3xorg/web)
-
-- [Content writers wanted: turn our posts into things people share](https://github.com/conn3xorg/web/issues/116)
-- [Writers wanted: edit the Ansible and Terraform migration guides](https://github.com/conn3xorg/web/issues/115)
-- [Content writers wanted: tell us where the website stops making sense](https://github.com/conn3xorg/web/issues/114)
-- [Writers wanted: follow the first-server tutorial and fix where it loses you](https://github.com/conn3xorg/web/issues/112)
-- [Content writers wanted: write a post about a real job Conn3x does](https://github.com/conn3xorg/web/issues/111)
-
-## [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)
-
-- [refactor(providers): careerviet and itviec carry the same city lookup twice](https://github.com/career-ops-hq/career-ops/issues/6430)
-- [fix(tracker-addition): a score summary bulleted with `•` is not read](https://github.com/career-ops-hq/career-ops/issues/6754)
-- [h1b-sponsor: move the duplicated displayClean() into lib/](https://github.com/career-ops-hq/career-ops/issues/4963)
-- [i18n: translate the interview modes (plan/practice/debrief) to Portuguese (Brazil)](https://github.com/career-ops-hq/career-ops/issues/3408)
-
-## [meshery/meshery.io](https://github.com/meshery/meshery.io)
-
-- [Touch interactions provide no visual feedback on Catalog cards in mobile view](https://github.com/meshery/meshery.io/issues/2797)
-- [Fix Button Text Visibility and Contrast in Mailing List Cards on the MLH Page](https://github.com/meshery/meshery.io/issues/3260)
-- [Fix Desktop Navigation Dropdown Background Styling in Light Mode](https://github.com/meshery/meshery.io/issues/3278)
-- [Fix Button Styling and Contrast for Relationship Type Tabs](https://github.com/meshery/meshery.io/issues/3257)
-- [Remove Gemini Watermark from Mesheryctl Relationship Commands Blog Image](https://github.com/meshery/meshery.io/issues/3259)
-- [Website: Consolidate duplicative and unused CSS](https://github.com/meshery/meshery.io/issues/896)
-- [[Bug] Copy Button Flickering on Hover](https://github.com/meshery/meshery.io/issues/2903)
-
-## [cuttle-cards/cuttle](https://github.com/cuttle-cards/cuttle)
-
-- [[DevEx]: Add TS prop types to nine already-migrated script setup components](https://github.com/cuttle-cards/cuttle/issues/1428)
-- [[DevEx]: Convert the gameHistory store to TypeScript](https://github.com/cuttle-cards/cuttle/issues/1424)
-- [[DevEx]: Convert the myGames store to TypeScript](https://github.com/cuttle-cards/cuttle/issues/1423)
-- [[DevEx]: Convert the snackbar store to TypeScript](https://github.com/cuttle-cards/cuttle/issues/1422)
-
-## [WebDecoy/FCaptcha](https://github.com/WebDecoy/FCaptcha)
-
-- [Add Swahili (sw) widget translation](https://github.com/WebDecoy/FCaptcha/issues/123)
-- [Add Bengali (bn) widget translation](https://github.com/WebDecoy/FCaptcha/issues/122)
-- [Add Urdu (ur) widget translation](https://github.com/WebDecoy/FCaptcha/issues/121)
-
-## [flisk-sh/fleet](https://github.com/flisk-sh/fleet)
-
-- [fix(security): http://fleet.flisk.si/ serves 200 instead of redirecting to https](https://github.com/flisk-sh/fleet/issues/72)
-- [fix(api): unknown /api/ paths on fleet.flisk.si return an HTML 404 page instead of JSON](https://github.com/flisk-sh/fleet/issues/71)
-- [bug: a timed-out command keeps running its next statement (sleep 20; echo never prints never)](https://github.com/flisk-sh/fleet/issues/68)
-- [perf(podlytics): every /podlytics view reads up to 20,000 call rows from D1 with no shared cache and no index on the filter](https://github.com/flisk-sh/fleet/issues/66)
-- [perf(web): fleet.flisk.si pages send 68 KB because 12-15 base64 logos are inlined in every page (9.8 KB without them)](https://github.com/flisk-sh/fleet/issues/65)
-- [Help wanted: test the seven new providers (Hopx, Blaxel, Runloop, Vercel, Fly Sprites, Morph, Upstash Box)](https://github.com/flisk-sh/fleet/issues/4)
-- [Help wanted: test and finish the boat provider](https://github.com/flisk-sh/fleet/issues/1)
-
-## [nextcloud/mail](https://github.com/nextcloud/mail)
-
-- [Add 'cancel' button to discard draft](https://github.com/nextcloud/mail/issues/2492)
-- [After move thread, app should select next available message](https://github.com/nextcloud/mail/issues/13965)
-
-## [neomjs/create-app](https://github.com/neomjs/create-app)
-
-- [The generated postinstall installs the engine's devDependencies twice](https://github.com/neomjs/create-app/issues/68)
-- [Fail before writing files when neo-app omits required flags on non-TTY stdin](https://github.com/neomjs/create-app/issues/79)
-- [The first app neo-app writes lacks the engine's ViewportController](https://github.com/neomjs/create-app/issues/52)
-
-## [flisk-sh/chat](https://github.com/flisk-sh/chat)
-
-- [perf(page): home page is one 236 KB inline document that is never cached (78,810 bytes on every visit)](https://github.com/flisk-sh/chat/issues/164)
-- [fix(security): chat.flisk.si sends no Permissions-Policy header, unlike readme and tools](https://github.com/flisk-sh/chat/issues/201)
-- [chore(repo): automatically delete head branches is off, so merged branches pile up](https://github.com/flisk-sh/chat/issues/192)
-- [ci(deps): no dependabot.yml, so outdated or vulnerable dependencies are never flagged](https://github.com/flisk-sh/chat/issues/190)
-- [chore(repo): flisk-sh/chat has no GitHub topics, so it cannot be found in search](https://github.com/flisk-sh/chat/issues/178)
-
-## [neomjs/neo-agent-brain](https://github.com/neomjs/neo-agent-brain)
-
-- [The Brain imports AGENTS.md's pointer marker instead of copying it](https://github.com/neomjs/neo-agent-brain/issues/1920)
-- [who_is_online counts identity nodes that record no account type](https://github.com/neomjs/neo-agent-brain/issues/1490)
-- [Three orchestrator modules build the tenant-repo key by hand](https://github.com/neomjs/neo-agent-brain/issues/1612)
-- [Antigravity and Codex acquire through the shared archive pipeline](https://github.com/neomjs/neo-agent-brain/issues/1660)
-- [Brain Unit says when a re-run re-compared the old suite reports](https://github.com/neomjs/neo-agent-brain/issues/1649)
-- [Merge readiness shows no earlier open PR on the same issue](https://github.com/neomjs/neo-agent-brain/issues/1631)
-- [A defect-note with one witness never reaches a triage decision](https://github.com/neomjs/neo-agent-brain/issues/1528)
-
-## [aws-samples/sample-collaborative-ai-dlc](https://github.com/aws-samples/sample-collaborative-ai-dlc)
-
-- [[Bug]: AgentCore amd64 image build fails on arm64 hosts: `claude --version` aborts under QEMU](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/932)
-- [[Feature]: Make the stage review gate easier to spot on the intent page](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/789)
-- [[RFC]: Upload files and share artifacts in chat and discussions](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/591)
-- [[Feature]: Represent Jira issues as a tree](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/680)
-- [[Feature]: Improve Space creation flow](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/632)
-
-## [nextcloud/documentation](https://github.com/nextcloud/documentation)
-
-- [File (drop) request seems outdated](https://github.com/nextcloud/documentation/issues/13446)
-- [Document regex syntax for Flow file-name matching](https://github.com/nextcloud/documentation/issues/11435)
-
-## [neomjs/neo-agent-skills](https://github.com/neomjs/neo-agent-skills)
-
-- [Document local neo-agent-skills-pr-body preflight and blob?raw=true embeds in pull-request-workflow.md](https://github.com/neomjs/neo-agent-skills/issues/433)
-- [README count arms pin the literal 40: a 41st skill turns five red](https://github.com/neomjs/neo-agent-skills/issues/412)
-- [Outside PR pickup names who coordinates competing fixes](https://github.com/neomjs/neo-agent-skills/issues/405)
-- [Document standalone neo-memory-core workflow for app-audience skills](https://github.com/neomjs/neo-agent-skills/issues/387)
-- [Set scheduledFor on dated requestPublish payloads in outbound-post](https://github.com/neomjs/neo-agent-skills/issues/381)
-- [Eight npm test suites fail on a Windows core.autocrlf checkout](https://github.com/neomjs/neo-agent-skills/issues/368)
-- [The design sweep's builder rule has no check](https://github.com/neomjs/neo-agent-skills/issues/345)
-- [The structure-map gate prints the whole tree: 98.5 KB per run](https://github.com/neomjs/neo-agent-skills/issues/329)
-
-## [Berserk-hub150/skillhawk](https://github.com/Berserk-hub150/skillhawk)
-
-- [[Good First Issue] Add safe defaults guidance for Finding titles [MC-101]](https://github.com/Berserk-hub150/skillhawk/issues/288)
-- [[Good First Issue] Add a safe-fixture writing tip [MC-007]](https://github.com/Berserk-hub150/skillhawk/issues/286)
-- [[Good First Issue] Add a regression-test tip [MC-014]](https://github.com/Berserk-hub150/skillhawk/issues/287)
-- [[Good First Issue] Add a SKILL.md trust-boundary tip [MC-012]](https://github.com/Berserk-hub150/skillhawk/issues/285)
-- [[Good First Issue] Add a suspicious-fixture writing tip [MC-008]](https://github.com/Berserk-hub150/skillhawk/issues/282)
-- [[Good First Issue] Add a SARIF-result tip [MC-015]](https://github.com/Berserk-hub150/skillhawk/issues/279)
-- [[Good First Issue] Add a false-positive review tip [MC-004]](https://github.com/Berserk-hub150/skillhawk/issues/266)
-- [[Good First Issue] Add least privilege guidance for Finding titles [MC-102]](https://github.com/Berserk-hub150/skillhawk/issues/267)
-- [[Good First Issue] Add an actionable-remediation tip [MC-003]](https://github.com/Berserk-hub150/skillhawk/issues/270)
-- [[Good First Issue] Add an educational-warning tip [MC-016]](https://github.com/Berserk-hub150/skillhawk/issues/268)
-- [[Good First Issue] Add a redaction tip [MC-009]](https://github.com/Berserk-hub150/skillhawk/issues/272)
-- [[2–5 min] Add one Claude Code review use case](https://github.com/Berserk-hub150/skillhawk/issues/29)
-
-## [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib)
-
-- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16911)
-- [[RFC]: Improve zero-dimensional ndarray creation in tests and examples](https://github.com/stdlib-js/stdlib/issues/16654)
-- [[RFC]: Add C implementation for `@stdlib/stats/base/dists/beta/quantile`](https://github.com/stdlib-js/stdlib/issues/3433)
-- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16453)
-- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16470)
-- [Fix EditorConfig lint errors](https://github.com/stdlib-js/stdlib/issues/16783)
-- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16662)
-- [[RFC]: Improve doctests for ndarray instances in documentation examples (tracking issue)](https://github.com/stdlib-js/stdlib/issues/9329)
-- [[RFC]: Improve doctests for complex number instances in documentation examples (tracking issue)](https://github.com/stdlib-js/stdlib/issues/8641)
-- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16563)
-- [Fix broken Markdown link: http://asmjs.org/spec/latest/](https://github.com/stdlib-js/stdlib/issues/16408)
-- [Fix broken Markdown link: https://docs.travis-ci.com/user/customizing-the-build](https://github.com/stdlib-js/stdlib/issues/16407)
-- [[RFC]: replace inline NaN generation with stdlib NaN constants in C source files (tracking issue)](https://github.com/stdlib-js/stdlib/issues/11743)
-
-## [jzheaux/reader](https://github.com/jzheaux/reader)
-
-- [Test what each browser-check step does in a browser](https://github.com/jzheaux/reader/issues/311)
-- [A choice's radio should take a press at least 24 by 24 pixels](https://github.com/jzheaux/reader/issues/310)
-
-## [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma)
-
-- [Using webhook notification provider with multiline messages results in broken payloads](https://github.com/louislam/uptime-kuma/issues/3778)
-- [On the maintenance creation form, link start and end times together](https://github.com/louislam/uptime-kuma/issues/7044)
-- [Support URL parameters so we can link directly to filtered dashboard view](https://github.com/louislam/uptime-kuma/issues/3672)
-- [GameDig Discord Server Monitoring](https://github.com/louislam/uptime-kuma/issues/4304)
-- [[GDPR] Add cookies consent when Google Analytics is Enabled](https://github.com/louislam/uptime-kuma/issues/4337)
-- [Adding templating to more notification providers](https://github.com/louislam/uptime-kuma/issues/646)
-
-## [Stars-and-Stripes-Honor-Flight/sshf-ui](https://github.com/Stars-and-Stripes-Honor-Flight/sshf-ui)
-
-- [Show the full middle name in the Training layout](https://github.com/Stars-and-Stripes-Honor-Flight/sshf-ui/issues/282)
-- [Keep flight status active on flown and deceased veteran and guardian records.](https://github.com/Stars-and-Stripes-Honor-Flight/sshf-ui/issues/279)
-- [Hide unused legacy waiver checkboxes on veteran and guardian forms](https://github.com/Stars-and-Stripes-Honor-Flight/sshf-ui/issues/278)
-- [Move guardian veteran status and service details to Personal Information](https://github.com/Stars-and-Stripes-Honor-Flight/sshf-ui/issues/276)
-- [Rename "Training See Doc" label to "Training See Medical"](https://github.com/Stars-and-Stripes-Honor-Flight/sshf-ui/issues/274)
-
-## [erdellll/preflight](https://github.com/erdellll/preflight)
-
-- [Add an npm run test:watch script](https://github.com/erdellll/preflight/issues/169)
-- [Add a test file for the debug-mode-production check](https://github.com/erdellll/preflight/issues/143)
-- [Add a test file for the no-terms-of-service check](https://github.com/erdellll/preflight/issues/142)
-- [Add a test file for the localhost-url-in-prod-config check](https://github.com/erdellll/preflight/issues/141)
-- [Add a test file for the open-redirect check](https://github.com/erdellll/preflight/issues/140)
-- [Add a test file for the firebase-rules-open check](https://github.com/erdellll/preflight/issues/139)
-- [Bring the Hindi README up to date](https://github.com/erdellll/preflight/issues/138)
-- [Translate the README into Filipino](https://github.com/erdellll/preflight/issues/137)
-- [Translate the README into Thai](https://github.com/erdellll/preflight/issues/136)
-- [Translate the README into Bengali](https://github.com/erdellll/preflight/issues/135)
-- [Translate the README into Arabic](https://github.com/erdellll/preflight/issues/134)
-- [Translate the README into Ukrainian](https://github.com/erdellll/preflight/issues/133)
-- [Translate the README into Vietnamese](https://github.com/erdellll/preflight/issues/132)
-- [Translate the README into Polish](https://github.com/erdellll/preflight/issues/131)
-- [Translate the README into Dutch](https://github.com/erdellll/preflight/issues/130)
-- [Translate the README into Italian](https://github.com/erdellll/preflight/issues/129)
-- [Add a git pre-push hook guide in docs/git-hook.md](https://github.com/erdellll/preflight/issues/78)
+## [cdxgen/cdxgen](https://github.com/cdxgen/cdxgen)
+
+- [Test the plugin in the Copilot CLI and app and open the awesome-copilot pull request](https://github.com/cdxgen/cdxgen/issues/4858)
+- [Test the plugin in Cursor, Gemini CLI, Kiro and opencode](https://github.com/cdxgen/cdxgen/issues/4859)
+- [cdxgen is missing from the OWASP production project list and the README OWASP logo is broken](https://github.com/cdxgen/cdxgen/issues/4847)
+- [[python] Automatic pip install is not working for python>=3.12 without wheel](https://github.com/cdxgen/cdxgen/issues/1531)
+- [[pnpm] capture requiresBuild and hasBin attributes](https://github.com/cdxgen/cdxgen/issues/802)
+- [[docker-compose] Support for automatically building compose images](https://github.com/cdxgen/cdxgen/issues/1759)
+- [[cli] container image-based generator](https://github.com/cdxgen/cdxgen/issues/1699)
+- [[formulation] formulation section is not populated without git](https://github.com/cdxgen/cdxgen/issues/920)
+- [[c/c++] do not match OS packages for stdlib](https://github.com/cdxgen/cdxgen/issues/788)
+- [[js] evinse for svelte apps might be broken](https://github.com/cdxgen/cdxgen/issues/787)
+- [[d] support for dub](https://github.com/cdxgen/cdxgen/issues/774)
+- [Update readme and docs regarding optional plugins](https://github.com/cdxgen/cdxgen/issues/599)
+- [gradle copy deps init script to speed up collectGradleDependencies](https://github.com/cdxgen/cdxgen/issues/593)
+- [cdxgen server api enhancements](https://github.com/cdxgen/cdxgen/issues/592)
+- [Support for buildroot .mk files](https://github.com/cdxgen/cdxgen/issues/543)
+- [Support for coursier cache](https://github.com/cdxgen/cdxgen/issues/542)
+- [MINGW PKGBUILD parser](https://github.com/cdxgen/cdxgen/issues/540)
+- [Add evidence for dotnet components](https://github.com/cdxgen/cdxgen/issues/536)
+- [Test against top 100 docker images](https://github.com/cdxgen/cdxgen/issues/500)
+- [Do not override spec-version for new dependency-track users](https://github.com/cdxgen/cdxgen/issues/499)
+- [Test with wrongsecrets](https://github.com/cdxgen/cdxgen/issues/484)
+- [Support for ivy xml](https://github.com/cdxgen/cdxgen/issues/473)
+- [Container image release workflow is just too slow](https://github.com/cdxgen/cdxgen/issues/397)
+- [Better documentation and logic writeup](https://github.com/cdxgen/cdxgen/issues/355)
+- [BOM per sub-project for multi-project builds (Java)](https://github.com/cdxgen/cdxgen/issues/234)
 
