@@ -4,9 +4,154 @@ This is a list of JavaScript repositories with good first issues for newcomers t
 
 This list gets updated every day at midnight.
 
-## [WordPress/wordpress-playground](https://github.com/WordPress/wordpress-playground)
+## [vercel/next.js](https://github.com/vercel/next.js)
 
-- [[CLI] Throws a message for invalid WordPress version](https://github.com/WordPress/wordpress-playground/issues/2816)
+- [Parameter on `AppType` is used incorrectly](https://github.com/vercel/next.js/issues/42846)
+- [`@next/next/no-html-link-for-pages` rule does not work with `pageExtensions`](https://github.com/vercel/next.js/issues/53473)
+- [Inconsistent Error Messaging / Handling in getStaticPaths](https://github.com/vercel/next.js/issues/41281)
+
+## [conn3xorg/web](https://github.com/conn3xorg/web)
+
+- [Content writers wanted: turn our posts into things people share](https://github.com/conn3xorg/web/issues/116)
+- [Writers wanted: edit the Ansible and Terraform migration guides](https://github.com/conn3xorg/web/issues/115)
+- [Content writers wanted: tell us where the website stops making sense](https://github.com/conn3xorg/web/issues/114)
+- [Writers wanted: follow the first-server tutorial and fix where it loses you](https://github.com/conn3xorg/web/issues/112)
+- [Content writers wanted: write a post about a real job Conn3x does](https://github.com/conn3xorg/web/issues/111)
+
+## [hackforla/tdm-calculator](https://github.com/hackforla/tdm-calculator)
+
+- [PDF Header and Footer Design Options](https://github.com/hackforla/tdm-calculator/issues/1343)
+
+## [layer5io/docs](https://github.com/layer5io/docs)
+
+- [Convert Images into Meshery Design.](https://github.com/layer5io/docs/issues/646)
+- [[Bug] Image not rendering correctly](https://github.com/layer5io/docs/issues/1207)
+- [[UI] Navbar causes horizontal scroll overflow and search bar input overlaps icons between 900px and 1100px](https://github.com/layer5io/docs/issues/1390)
+- [[Docs] Convert Static Image to Meshery Design - 4](https://github.com/layer5io/docs/issues/794)
+- [[Docs] Convert Static Image to Meshery Design - 3](https://github.com/layer5io/docs/issues/793)
+- [Screen capture includes Grammarly](https://github.com/layer5io/docs/issues/543)
+
+## [neomjs/neo](https://github.com/neomjs/neo)
+
+- [Remove duplicate mounted listener in plugin.Responsive](https://github.com/neomjs/neo/issues/23270)
+- [Plugins follow owner appName symmetrically with windowId](https://github.com/neomjs/neo/issues/23269)
+- [Migrate and enhance Theme Cyberpunk on the v14.1 design system](https://github.com/neomjs/neo/issues/23194)
+- [Modernize legacy Apps & Examples CSS while preserving visual design](https://github.com/neomjs/neo/issues/23191)
+- [Complete the catalog’s light and dark cover backfill](https://github.com/neomjs/neo/issues/21942)
+- [The Grid tutorial and its companion link read back on the released 14.1 site](https://github.com/neomjs/neo/issues/22894)
+- [Sparkline.spec.mjs flakes when inter-test pause trips stressLevel](https://github.com/neomjs/neo/issues/22982)
+- [Split Form and Component buckets and add missing shipped Neo widgets](https://github.com/neomjs/neo/issues/22960)
+- [Gantt's last private methods become protected seams, with a subclass spec](https://github.com/neomjs/neo/issues/22897)
+- [Refactor src/gantt/* to idiomatic Neo Engine and coding standards](https://github.com/neomjs/neo/issues/22306)
+- [A prepared child added outside its container's landed tree is mounted without DOM](https://github.com/neomjs/neo/issues/22384)
+- [Theme Mnemosyne on Gantt, Scheduler and Timeline](https://github.com/neomjs/neo/issues/22717)
+- [Theme Mnemosyne on the Portal](https://github.com/neomjs/neo/issues/22719)
+- [Theme Mnemosyne across the component families: one contact sheet each](https://github.com/neomjs/neo/issues/22720)
+- [Responsive plugin's body orientation classes never reach the DOM](https://github.com/neomjs/neo/issues/22194)
+- [Three grid unit specs wait on fixed sleeps and fail on Windows](https://github.com/neomjs/neo/issues/22388)
+- [Let create-component finish without opening a preview](https://github.com/neomjs/neo/issues/22251)
+
+## [Translate-It-App/Translate-It](https://github.com/Translate-It-App/Translate-It)
+
+- [Translate selected page text when opening the popup](https://github.com/Translate-It-App/Translate-It/issues/255)
+- [Improve text-selection icon positioning on Firefox](https://github.com/Translate-It-App/Translate-It/issues/219)
+
+## [nirholas/three.ws](https://github.com/nirholas/three.ws)
+
+- [Money Pulse: compact numbers roll over into the wrong unit (`$1000`, `1000.0k`)](https://github.com/nirholas/three.ws/issues/344)
+- [Upload check: `isValidGlbMagic` skips the declared-length check the server enforces](https://github.com/nirholas/three.ws/issues/341)
+
+## [Stanley03-arch/Rabbit](https://github.com/Stanley03-arch/Rabbit)
+
+- [docs: add one-line example for rabbit warm in QUICKSTART](https://github.com/Stanley03-arch/Rabbit/issues/15)
+- [docs: add Windows troubleshooting examples for large MoE (RABBIT_NO_MMAP)](https://github.com/Stanley03-arch/Rabbit/issues/9)
+- [test: offline stream edge cases (missing expert, shared-only, empty shard)](https://github.com/Stanley03-arch/Rabbit/issues/8)
+- [Fill docs/BENCHMARKS.md with real rabbit bench --json numbers](https://github.com/Stanley03-arch/Rabbit/issues/7)
+
+## [Slatebox/slatebox](https://github.com/Slatebox/slatebox)
+
+- [Docs cross-check still expects 'own AI key' in the READMEs](https://github.com/Slatebox/slatebox/issues/71)
+- [Docs: remove the unused retype.yml](https://github.com/Slatebox/slatebox/issues/70)
+- [Remove commented-out console.log lines from the app](https://github.com/Slatebox/slatebox/issues/68)
+
+## [serverless/serverless](https://github.com/serverless/serverless)
+
+- [Cannot use nested operator on function events](https://github.com/serverless/serverless/issues/11757)
+
+## [aws-samples/sample-collaborative-ai-dlc](https://github.com/aws-samples/sample-collaborative-ai-dlc)
+
+- [[Feature]: Show Owners pending access requests on the space page](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/1035)
+- [[Bug]: Workspace init leaves the checkout on the default branch when the intent branch is named like a tracked path](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/999)
+- [Broken external links in the documentation](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/996)
+- [[Docs]: Check external documentation links on a schedule](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/962)
+- [[Feature]: Represent Jira issues as a tree](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/680)
+- [[Bug]: AgentCore amd64 image build fails on arm64 hosts: `claude --version` aborts under QEMU](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/932)
+
+## [cuttle-cards/cuttle](https://github.com/cuttle-cards/cuttle)
+
+- [[DevEx]: Clean up and centralize the "Waiting for Game to Start" overlays](https://github.com/cuttle-cards/cuttle/issues/806)
+- [[DevEx]: Add TS prop types to nine already-migrated script setup components](https://github.com/cuttle-cards/cuttle/issues/1428)
+- [[DevEx]: Convert the gameHistory store to TypeScript](https://github.com/cuttle-cards/cuttle/issues/1424)
+- [[DevEx]: Convert the myGames store to TypeScript](https://github.com/cuttle-cards/cuttle/issues/1423)
+- [[DevEx]: Convert the snackbar store to TypeScript](https://github.com/cuttle-cards/cuttle/issues/1422)
+
+## [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream)
+
+- [[ACTION] Zoho Mail: Expand MCP & action coverage for full browser-parity mailbox management](https://github.com/PipedreamHQ/pipedream/issues/22694)
+- [[ACTION]](https://github.com/PipedreamHQ/pipedream/issues/22674)
+- [Create Embedding](https://github.com/PipedreamHQ/pipedream/issues/22400)
+- [Want to connect freelancer.com to Claude as a freelancer not client](https://github.com/PipedreamHQ/pipedream/issues/22535)
+- [[TRIGGER]](https://github.com/PipedreamHQ/pipedream/issues/22521)
+- [[ACTION] WhoisFreaks: new actions (WHOIS history, DNS history, reverse DNS, DNS lookup, ASN WHOIS, typosquatting) + updated logo and description](https://github.com/PipedreamHQ/pipedream/issues/22420)
+- [[ACTION] Simplify Notion upload image affordance](https://github.com/PipedreamHQ/pipedream/issues/20537)
+
+## [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+
+- [[Feature]: Sync cart badge, total, and sidebar across open browser tabs using the window storage event on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/90)
+- [[Feature]: Add Previous / Next product navigation and ArrowLeft / ArrowRight keyboard support inside the quick-view modal on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/89)
+- [[Feature]: Extract hardcoded 16-product catalog into data/products.json with schema validation](https://github.com/Ayaan-20-11/Zentro-/issues/88)
+- [[Feature]: Add product star ratings and review counts to product cards and quick-view modal on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/79)
+- [[Feature]: Add "Order Again" button on success.html to restore lastOrder items into the cart](https://github.com/Ayaan-20-11/Zentro-/issues/78)
+- [[Docs]: Add docs/ARCHITECTURE.md covering localStorage schema, page flow, and DOM test harness usage](https://github.com/Ayaan-20-11/Zentro-/issues/71)
+- [[A11y]: Add <main> landmark, "Skip to main content" link, and aria-live toast region on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/70)
+- [[Feature]: Add simulated Payment Method selector (COD / Demo UPI / Demo Card) on checkout.html](https://github.com/Ayaan-20-11/Zentro-/issues/69)
+- [[Feature]: Add Grid / List view toggle for the product catalog with localStorage persistence on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/68)
+- [[Feature]: Show live digit counter ("X / 10 digits") under the mobile number input on index.html](https://github.com/Ayaan-20-11/Zentro-/issues/67)
+- [[Feature]: Make navbar Zentro logo clickable to scroll to top and add footer quick-navigation links on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/66)
+- [[Feature]: Add temporary "Added ✓" confirmation state on product card Add To Cart buttons in home.html](https://github.com/Ayaan-20-11/Zentro-/issues/65)
+- [[Bug]: Prevent #cart-sidebar and #product-popup from overlapping when opened simultaneously on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/63)
+- [[Feature]: Add "Share Product" copy-link button and URL query deep-linking in quick-view modal on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/60)
+- [[Feature]: Add "Continue as Guest" quick-entry option on index.html](https://github.com/Ayaan-20-11/Zentro-/issues/58)
+- [[Feature]: Show live "In Cart" quantity badge on product cards in home.html](https://github.com/Ayaan-20-11/Zentro-/issues/57)
+- [[Bug]: Trim userName and guard missing DOM elements in script.js](https://github.com/Ayaan-20-11/Zentro-/issues/56)
+- [[Bug]: Remove stray debug console.log calls in addToCart on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/55)
+- [[Bug]: Trigger product search on input event instead of keyup so paste, cut, and autofill update results](https://github.com/Ayaan-20-11/Zentro-/issues/54)
+- [[Bug]: Guard proceedToCheckout, increaseQuantity, and decreaseQuantity against null or missing cart entries](https://github.com/Ayaan-20-11/Zentro-/issues/50)
+- [[Feature]: Add "Copy Order ID" button with feedback state on success.html](https://github.com/Ayaan-20-11/Zentro-/issues/53)
+- [[Feature]: Add "/" keyboard shortcut to focus search bar and Escape to blur on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/52)
+- [[Bug]: Prefill Full Name and Phone Number on checkout.html from saved localStorage user details](https://github.com/Ayaan-20-11/Zentro-/issues/51)
+- [[Bug]: Add missing lang="en" attribute and consistent :focus-visible outline on success.html](https://github.com/Ayaan-20-11/Zentro-/issues/49)
+- [[Feature]: Add "Print / Save Receipt" button and print stylesheet on success.html](https://github.com/Ayaan-20-11/Zentro-/issues/45)
+- [[A11y]: Respect prefers-reduced-motion media query for animations across all pages](https://github.com/Ayaan-20-11/Zentro-/issues/44)
+- [[Feature]: Add live search result count indicator and Clear Search button on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/42)
+- [[Feature]: Add custom Zentro SVG favicon and consistent page titles across all HTML pages](https://github.com/Ayaan-20-11/Zentro-/issues/41)
+- [[Bug]: Fix Windows compatibility in tests/validate.test.mjs nodeOnlyPath helper](https://github.com/Ayaan-20-11/Zentro-/issues/36)
+- [[Feature]: Add demo promo code input and discount calculation in the cart sidebar](https://github.com/Ayaan-20-11/Zentro-/issues/31)
+- [[Feature]: Add short product descriptions and display them in the quick-view modal](https://github.com/Ayaan-20-11/Zentro-/issues/32)
+- [[Feature]: Display per-item line subtotal and total item count in the cart sidebar](https://github.com/Ayaan-20-11/Zentro-/issues/30)
+- [[Bug]: Pin cart total formatting to en-IN locale in home.html](https://github.com/Ayaan-20-11/Zentro-/issues/28)
+- [[Feature]: Add user profile menu with Sign Out / Switch User action on navbar profile icon](https://github.com/Ayaan-20-11/Zentro-/issues/26)
+- [[Feature]: Add per-item Remove button and Reset confirmation in the cart sidebar](https://github.com/Ayaan-20-11/Zentro-/issues/25)
+- [[Feature]: Add a floating "Back to Top" button on home.html when scrolling down](https://github.com/Ayaan-20-11/Zentro-/issues/23)
+- [[Feature]: Add "Shop Now" call-to-action button in the hero section on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/22)
+- [[Bug]: Trim whitespace in product search and show an empty-state message when no products match](https://github.com/Ayaan-20-11/Zentro-/issues/21)
+- [[Bug]: Pressing Enter in login or checkout inputs does not submit the form](https://github.com/Ayaan-20-11/Zentro-/issues/19)
+- [[Docs/Perf]: Add lazy loading and sized image URLs to product cards and document media assets](https://github.com/Ayaan-20-11/Zentro-/issues/16)
+- [[Chore]: Remove orphaned markup, duplicate scroll/toast code, and fix script placement](https://github.com/Ayaan-20-11/Zentro-/issues/15)
+- [[A11y]: Add descriptive alt attributes to all images and labels to all form inputs](https://github.com/Ayaan-20-11/Zentro-/issues/13)
+- [[UI]: Fix mobile layout overflow and missing viewport tag on entry, checkout, and success pages](https://github.com/Ayaan-20-11/Zentro-/issues/6)
+- [[UI]: Style navbar Reset button and fix misleading cursor on non-clickable bot avatar](https://github.com/Ayaan-20-11/Zentro-/issues/5)
+- [[Bug]: Fix missing toast on repeat Add to Cart and blank empty-cart state on item removal](https://github.com/Ayaan-20-11/Zentro-/issues/2)
 
 ## [IgorGanapolsky/ThumbGate](https://github.com/IgorGanapolsky/ThumbGate)
 
@@ -34,18 +179,50 @@ This list gets updated every day at midnight.
 - [docs: `npm run diagrams:paperbanana` no longer exists](https://github.com/IgorGanapolsky/ThumbGate/issues/5475)
 - [docs: INTENT_ROUTER.md tells readers to run npm scripts that don't exist](https://github.com/IgorGanapolsky/ThumbGate/issues/5474)
 
-## [aws-samples/sample-collaborative-ai-dlc](https://github.com/aws-samples/sample-collaborative-ai-dlc)
+## [opethlike/reefglass-aquarium](https://github.com/opethlike/reefglass-aquarium)
 
-- [[RFC]: Upload files and share artifacts in chat and discussions](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/591)
-- [[Bug]: Workspace init leaves the checkout on the default branch when the intent branch is named like a tracked path](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/999)
-- [Broken external links in the documentation](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/996)
-- [[Docs]: Check external documentation links on a schedule](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/962)
-- [[Docs]: Build the docs strictly on pull requests and check navigation and in-app doc links](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/956)
-- [[Feature]: Represent Jira issues as a tree](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/680)
-- [[Bug]: AgentCore amd64 image build fails on arm64 hosts: `claude --version` aborts under QEMU](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/932)
+- [Add shareable reef URL links (#reef=...) with copy button and non-destructive preview banner](https://github.com/opethlike/reefglass-aquarium/issues/72)
+- [Click any swimming fish or invertebrate in the reef to inspect species, live size, and growth](https://github.com/opethlike/reefglass-aquarium/issues/71)
+- [Harden keyboard focus management, IME Escape handling, and idle-wake across the aquarium UI](https://github.com/opethlike/reefglass-aquarium/issues/68)
+- [Export coral, profile, and audio modules for Node.js and verify bundled HTML assets](https://github.com/opethlike/reefglass-aquarium/issues/67)
+- [Expand Reef simulation, predation matrix, and tank-capacity test suite](https://github.com/opethlike/reefglass-aquarium/issues/66)
+- [Add comprehensive catalog, artwork, and swimming-profile integrity test suite](https://github.com/opethlike/reefglass-aquarium/issues/65)
+- [Support em dashes and nonbreaking hyphens in animal search](https://github.com/opethlike/reefglass-aquarium/issues/54)
+- [Handle a rejected browser fullscreen request](https://github.com/opethlike/reefglass-aquarium/issues/53)
+- [Prevent disabled buttons from depressing on click](https://github.com/opethlike/reefglass-aquarium/issues/27)
+- [Run the Node.js test suite on every pull request](https://github.com/opethlike/reefglass-aquarium/issues/10)
+- [Show the source of reef-compatibility ratings and label unrated species](https://github.com/opethlike/reefglass-aquarium/issues/9)
+
+## [flisk-sh/ranker](https://github.com/flisk-sh/ranker)
+
+- [No sitemap.xml, no Sitemap line in robots.txt and no canonical links](https://github.com/flisk-sh/ranker/issues/2)
+- [fix(a11y): the ranker.flisk.si home page has no main landmark, so screen-reader users cannot jump to the content](https://github.com/flisk-sh/ranker/issues/24)
+- [perf(page): ranker.flisk.si home page is 195 KB of HTML with 110 inline SVGs and no cache rule or ETag](https://github.com/flisk-sh/ranker/issues/29)
+- [chore(repo): ranker has no GitHub topics and no homepage URL in the About box](https://github.com/flisk-sh/ranker/issues/5)
+
+## [blowhorn-ai/tells](https://github.com/blowhorn-ai/tells)
+
+- [[Website] "Think the test is wrong, or missing something?" coloring is low contrast](https://github.com/blowhorn-ai/tells/issues/141)
+- [Capture Tells output in Multilogin](https://github.com/blowhorn-ai/tells/issues/75)
+- [Capture Tells output in GoLogin](https://github.com/blowhorn-ai/tells/issues/76)
+- [Capture Tells output in AdsPower](https://github.com/blowhorn-ai/tells/issues/77)
+- [Capture Tells output in Kameleo](https://github.com/blowhorn-ai/tells/issues/80)
+- [Capture Tells output in Incogniton](https://github.com/blowhorn-ai/tells/issues/79)
+- [Capture Tells output in Dolphin Anty](https://github.com/blowhorn-ai/tells/issues/78)
+- [Capture Tells output in Social Browser](https://github.com/blowhorn-ai/tells/issues/82)
+
+## [flisk-sh/flisk-template-adonisjs](https://github.com/flisk-sh/flisk-template-adonisjs)
+
+- [ci(e2e): the flisk up job has no timeout-minutes, so a hang holds a runner for 6 hours](https://github.com/flisk-sh/flisk-template-adonisjs/issues/3)
+- [fix(template): service.json lacks "webUi": true, so flisk status prints an /api/adonis-app URL that cannot show the page](https://github.com/flisk-sh/flisk-template-adonisjs/issues/5)
 
 ## [flisk-sh/chat](https://github.com/flisk-sh/chat)
 
+- [a11y(sites): published pages keep smooth scrolling under prefers-reduced-motion (3 of 3 pages, both looks)](https://github.com/flisk-sh/chat/issues/832)
+- [fix(sites): portfolio "About" section has the page title as its h2 and no about text, only skills (3 of 6 already in the hero)](https://github.com/flisk-sh/chat/issues/831)
+- [fix(sites): event schedule times cut at 20 chars ("January 8, 2027 · 7:") and the heading is always "The day"](https://github.com/flisk-sh/chat/issues/828)
+- [fix(chat): step label says "Drawing a event page" and "Drawing a prices page" (hard-coded article, English in all 10 locales)](https://github.com/flisk-sh/chat/issues/829)
+- [fix(http): wrong method on existing routes returns 404 HTML (1383 B) with no Allow header, not 405](https://github.com/flisk-sh/chat/issues/714)
 - [ci(labels): 195 of the last 200 PRs have no label and the repo has no PR labeller](https://github.com/flisk-sh/chat/issues/817)
 - [chore(repo): 47% of the 91 labels have no description, 5 label pairs mean the same thing (a11y 31 vs accessibility 38, dx 23 vs developer-experience 55)](https://github.com/flisk-sh/chat/issues/806)
 - [fix(pages): invitation RSVP submit throws "messageEl.removeClass is not a function" (jQuery call without jQuery): 0 of 3 submits show confirmation](https://github.com/flisk-sh/chat/issues/800)
@@ -55,17 +232,11 @@ This list gets updated every day at midnight.
 - [fix(pages): generated quiz: 2 clicks inside 800 ms score twice and skip a question (no answer lock)](https://github.com/flisk-sh/chat/issues/783)
 - [perf(page): home page is one 236 KB inline document that is never cached (78,810 bytes on every visit)](https://github.com/flisk-sh/chat/issues/164)
 - [perf(auth): the 'Sign-in failed' page (400) is 158,987 B with no Content-Encoding, for 1,945 B of visible markup; / and /404 are brotli](https://github.com/flisk-sh/chat/issues/681)
-- [perf(pages): /s/<id> pages and apple-touch-icon have no ETag or Last-Modified, so every revisit after 60 s re-downloads up to 171,974 B](https://github.com/flisk-sh/chat/issues/772)
 - [fix(pages): generated cart math: total adds a hidden 10%, the Total row is overwritten, and $ and (n) formats are lost on update](https://github.com/flisk-sh/chat/issues/762)
 - [fix(pages): 4 of 4 product images on a generated shop page are blocked by the page CSP (external via.placeholder.com, no img-src)](https://github.com/flisk-sh/chat/issues/761)
-- [fix(seo): og:title and twitter:title stay 'Flisk Chat' on all 9 non-English locale pages while <title> is localized](https://github.com/flisk-sh/chat/issues/721)
 - [fix(i18n): /ja/ still shows the composer modes, sign-in and top-bar labels in English](https://github.com/flisk-sh/chat/issues/602)
-- [Settings > Connectors and Plugins catalog disagree: Weather missing from Settings](https://github.com/flisk-sh/chat/issues/719)
 - [Plugins catalog header says "36 ready" but GitHub and Linear are counted as ready while a signed-out guest sees only "Connect" links](https://github.com/flisk-sh/chat/issues/717)
-- [Compressed responses (br and gzip) carry no Vary: Accept-Encoding, including the immutable 1-year cached /_app/app.*.js and HTML pages](https://github.com/flisk-sh/chat/issues/716)
 - [Locale pages /ja/ /zh/ /hi/ leave UI strings and aria names in English: hi has 11 English control names, ja/zh show 'Quick' at 375px](https://github.com/flisk-sh/chat/issues/715)
-- [fix(http): wrong method on existing routes returns 404 HTML (1383 B) with no Allow header, not 405](https://github.com/flisk-sh/chat/issues/714)
-- [Decorative 'Guest' avatar (div role=img, 24px) is in the tab order with tabindex=0 and no action](https://github.com/flisk-sh/chat/issues/713)
 - [fix(copy): the attach limit says '5 MB in all' but allows up to 5,242,880 B (5 MiB), the toast is 'Attached files can be 5 MB in all', and a 4th file is dropped without a name](https://github.com/flisk-sh/chat/issues/648)
 - [fix(a11y): shortcut hints say 'Command + Shift + O' and 'Left arrow' in English in all locales (4 of 6 name Command, never Ctrl)](https://github.com/flisk-sh/chat/issues/708)
 - [fix(a11y): the aria-live region announces raw Markdown for connector answers: '**', '[map](https://maps.flisk.si/?place=...)' and '- ' bullets](https://github.com/flisk-sh/chat/issues/702)
@@ -113,164 +284,4 @@ This list gets updated every day at midnight.
 - [fix(security): chat.flisk.si sends no Permissions-Policy header, unlike readme and tools](https://github.com/flisk-sh/chat/issues/201)
 - [chore(repo): automatically delete head branches is off, so merged branches pile up](https://github.com/flisk-sh/chat/issues/192)
 - [chore(repo): flisk-sh/chat has no GitHub topics, so it cannot be found in search](https://github.com/flisk-sh/chat/issues/178)
-
-## [bpmn-io/bpmn-js](https://github.com/bpmn-io/bpmn-js)
-
-- [Cannot use `bpmnjs.on` in module constructor when eagerly loaded](https://github.com/bpmn-io/bpmn-js/issues/1624)
-- [I can model a message element of a message flow](https://github.com/bpmn-io/bpmn-js/issues/447)
-
-## [atomantic/critical-mass](https://github.com/atomantic/critical-mass)
-
-- [Retry legacy placeTakeProfitOrder as taker when adapter returns a non-throwing post-only rejection](https://github.com/atomantic/critical-mass/issues/2322)
-- [Fail closed on malformed pages, cursor cycles, and page-cap truncation in Coinbase getAccountBalance and getOrder](https://github.com/atomantic/critical-mass/issues/2321)
-- [Expose divergenceScalePct, wsConnectGraceMs, and fillDriftSweepMs in the Regime config editor](https://github.com/atomantic/critical-mass/issues/2299)
-- [Show neutral multipliers and stale indicator in MacroRegimePanel when macro data is stale](https://github.com/atomantic/critical-mass/issues/2297)
-- [Report engineDown from GET /api/exchanges so ExchangeSelector does not show dead engines as Running](https://github.com/atomantic/critical-mass/issues/2313)
-- [Replace dynamically interpolated Tailwind badge classes in ExchangeSelector dropdown with static literals](https://github.com/atomantic/critical-mass/issues/2314)
-- [Remove stale EOL alpine:3.20 prerequisite from Docker storage smoke test note in README.md](https://github.com/atomantic/critical-mass/issues/2338)
-- [Preserve durable fund state in loadLiveState when position and cyclesCompleted are zero](https://github.com/atomantic/critical-mass/issues/2324)
-- [Show all 11 aggressiveness preset parameters in AggressivenessControl preview](https://github.com/atomantic/critical-mass/issues/2301)
-- [Remove redundant global npm@12.2.2 install from Dockerfile runtime stage](https://github.com/atomantic/critical-mass/issues/2295)
-- [Reuse parseTradeDate in GET /api/updown/scorecard-analysis to reject impossible calendar dates](https://github.com/atomantic/critical-mass/issues/2310)
-- [Emit regime:closed when a stopped draining fund auto-closes in regime:status](https://github.com/atomantic/critical-mass/issues/2300)
-- [Raise remaining UpDown buttons, CLOSE signal badges, and chart reference labels to 4.5:1 contrast](https://github.com/atomantic/critical-mass/issues/2290)
-
-## [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream)
-
-- [[ACTION] Zoho Mail: Expand MCP & action coverage for full browser-parity mailbox management](https://github.com/PipedreamHQ/pipedream/issues/22694)
-- [[ACTION]](https://github.com/PipedreamHQ/pipedream/issues/22674)
-- [Create Embedding](https://github.com/PipedreamHQ/pipedream/issues/22400)
-- [Want to connect freelancer.com to Claude as a freelancer not client](https://github.com/PipedreamHQ/pipedream/issues/22535)
-- [[TRIGGER]](https://github.com/PipedreamHQ/pipedream/issues/22521)
-- [[ACTION] Simplify Notion upload image affordance](https://github.com/PipedreamHQ/pipedream/issues/20537)
-
-## [AhmedNavaz/codeshi](https://github.com/AhmedNavaz/codeshi)
-
-- [Wrap UI strings in the Files & Attachments panel (public/files.js) for translation (#27)](https://github.com/AhmedNavaz/codeshi/issues/173)
-- [Fix stale or inconsistent interface wording across Plan, Flow, Setup, and Settings](https://github.com/AhmedNavaz/codeshi/issues/169)
-- [Setup preselects Codex instead of the connected agent with the most room](https://github.com/AhmedNavaz/codeshi/issues/166)
-
-## [vercel/next.js](https://github.com/vercel/next.js)
-
-- [Parameter on `AppType` is used incorrectly](https://github.com/vercel/next.js/issues/42846)
-- [`@next/next/no-html-link-for-pages` rule does not work with `pageExtensions`](https://github.com/vercel/next.js/issues/53473)
-- [Inconsistent Error Messaging / Handling in getStaticPaths](https://github.com/vercel/next.js/issues/41281)
-
-## [frakment/skills](https://github.com/frakment/skills)
-
-- [Add Windows PowerShell examples for registry requests](https://github.com/frakment/skills/issues/8)
-- [Verify the Expo discovery and install workflow](https://github.com/frakment/skills/issues/4)
-- [Verify the Web discovery and install workflow](https://github.com/frakment/skills/issues/3)
-
-## [coreguard-global/CoreGuard](https://github.com/coreguard-global/CoreGuard)
-
-- [[Good first issues] Terminology guard and documentation hardening for CG-ZK/1](https://github.com/coreguard-global/CoreGuard/issues/186)
-- [Add a tampered-step negative control to the public handover corpus](https://github.com/coreguard-global/CoreGuard/issues/165)
-- [Good first issue: 10 named adversarial vectors for Wave 6 (session keys, assets, envelopes)](https://github.com/coreguard-global/CoreGuard/issues/151)
-- [Docs: 20 worked examples (one per Wave 6 tool) with expected verdicts and one deliberate failure each](https://github.com/coreguard-global/CoreGuard/issues/148)
-- [Feature: TypeScript declarations for the 20 Wave 6 tools and their result envelopes](https://github.com/coreguard-global/CoreGuard/issues/143)
-- [Community bounties & contributor program (open call)](https://github.com/coreguard-global/CoreGuard/issues/31)
-- [Docs: Independent re-derivation kit (reviewer kit for Stellar judges)](https://github.com/coreguard-global/CoreGuard/issues/28)
-- [Enhancement: Stellar wallet integration example (Freighter/Lobstr/Rabet)](https://github.com/coreguard-global/CoreGuard/issues/27)
-
-## [layer5io/layer5](https://github.com/layer5io/layer5)
-
-- [[UI] Related Resources carousel squeezes 3 cards side-by-side on mobile viewports](https://github.com/layer5io/layer5/issues/8620)
-- [[UI]: Unwanted border and incorrect Layer5 logo color in “Join the Conversation” box](https://github.com/layer5io/layer5/issues/7958)
-- [Fix card animation not triggering automatically on mobile](https://github.com/layer5io/layer5/issues/8093)
-- [Enhance or replace the "Star the Repo" button](https://github.com/layer5io/layer5/issues/7859)
-- [Fix Repeated State Updates in DeployServiceMesh Progress Component](https://github.com/layer5io/layer5/issues/8416)
-- [[Screenshots] Cloudevents under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4869)
-- [[SEO] First Contentful Paint (FCP): gatsby-plugin-webpack-bundle-analyser-v2](https://github.com/layer5io/layer5/issues/6449)
-- [Community Membership paragraph alignment issue](https://github.com/layer5io/layer5/issues/8085)
-- [[Screenshots] Fabedge under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/5330)
-- [Relocate partner logos to appropriate directory in static folder.](https://github.com/layer5io/layer5/issues/7256)
-
-## [nextcloud/notes](https://github.com/nextcloud/notes)
-
-- [No confirmation for deleting a note](https://github.com/nextcloud/notes/issues/1548)
-
-## [HarnessMD/munder-difflin](https://github.com/HarnessMD/munder-difflin)
-
-- [Windows: Task Manager shows processes as the marketing tagline instead of "Munder Difflin"](https://github.com/HarnessMD/munder-difflin/issues/215)
-- [Add support for new CLI agents](https://github.com/HarnessMD/munder-difflin/issues/104)
-- [macOS: installer window cannot be moved and the submit button falls off-screen on short displays](https://github.com/HarnessMD/munder-difflin/issues/305)
-
-## [usebruno/bruno](https://github.com/usebruno/bruno)
-
-- [📌 Feature Request: Add "Pin to Top" or "Favorite Collection" Feature for Better Collection Management](https://github.com/usebruno/bruno/issues/4298)
-- [Would be nice to have a prettiy option over at "scripts", "tests".](https://github.com/usebruno/bruno/issues/2518)
-- [Context menu appears at wrong spot](https://github.com/usebruno/bruno/issues/9403)
-- [[Monaco Editor] Alt+G / Option+G triggers "Jump to Line" instead of typing "@" on macOS (German layout)](https://github.com/usebruno/bruno/issues/9114)
-
-## [blindtk/personal-site](https://github.com/blindtk/personal-site)
-
-- [Add tests for fetchJsonOnce (static/src/scripts/fetch-once.js)](https://github.com/blindtk/personal-site/issues/278)
-- [Worker: fail closed when RATE_SALT is missing instead of using a public default](https://github.com/blindtk/personal-site/issues/279)
-
-## [amih/seferehov](https://github.com/amih/seferehov)
-
-- [SFR-UH-09: Fix outdated model texts](https://github.com/amih/seferehov/issues/45)
-- [More in the demo: a home shelf and a review](https://github.com/amih/seferehov/issues/99)
-- [Accessibility check of the demo pages](https://github.com/amih/seferehov/issues/98)
-- [A test that every text exists in Hebrew and English](https://github.com/amih/seferehov/issues/97)
-- [Tests for picking video frames (server/src/frames.js)](https://github.com/amih/seferehov/issues/96)
-- [Tests for the web-check helpers (server/src/websearch.js)](https://github.com/amih/seferehov/issues/95)
-- [Tests for itemSteps (server/src/steps.js)](https://github.com/amih/seferehov/issues/94)
-
-## [CesiumGS/cesium](https://github.com/CesiumGS/cesium)
-
-- [Ongoing documentation fixes](https://github.com/CesiumGS/cesium/issues/11749)
-
-## [laaielichter/Ai-edit-studio](https://github.com/laaielichter/Ai-edit-studio)
-
-- [docs: the full agent guide (AGENT-GUIDE.md) exists only in Dutch; write an English version, one section per PR](https://github.com/laaielichter/Ai-edit-studio/issues/141)
-- [docs: translate the README quick start into your language (German, Spanish, French, Portuguese, Chinese, Japanese ...)](https://github.com/laaielichter/Ai-edit-studio/issues/108)
-- [docs: a story-format tutorial with three ready-to-run sample stories (no footage, no music files, no stock assets needed)](https://github.com/laaielichter/Ai-edit-studio/issues/107)
-
-## [TanbirRamim/open-source-radar](https://github.com/TanbirRamim/open-source-radar)
-
-- [Show the stale data note on the beginner pages too](https://github.com/TanbirRamim/open-source-radar/issues/725)
-- [Test that a partly translated page stays fully English](https://github.com/TanbirRamim/open-source-radar/issues/740)
-- [Add the star link to the /stats/ pages](https://github.com/TanbirRamim/open-source-radar/issues/738)
-- [Add the star link to the RSS feed index](https://github.com/TanbirRamim/open-source-radar/issues/739)
-- [Add a node test for advancedFilterCount and writeUrl](https://github.com/TanbirRamim/open-source-radar/issues/727)
-- [Translate chapter 3 (Choose a project) to Hebrew](https://github.com/TanbirRamim/open-source-radar/issues/723)
-- [Translate chapter 2 (Set up your tools) to Hebrew](https://github.com/TanbirRamim/open-source-radar/issues/722)
-- [Translate chapter 7 (communication) to Arabic](https://github.com/TanbirRamim/open-source-radar/issues/710)
-- [Link the repo name in the New this week list on /beginner/](https://github.com/TanbirRamim/open-source-radar/issues/622)
-- [Add a <ttl> to the RSS feeds](https://github.com/TanbirRamim/open-source-radar/issues/616)
-- [Translate chapter 6 (rules before you start) to Polish](https://github.com/TanbirRamim/open-source-radar/issues/577)
-- [Translate chapter 9 (keep going) to Italian](https://github.com/TanbirRamim/open-source-radar/issues/489)
-- [Translate chapter 6 (rules before you start) to Arabic](https://github.com/TanbirRamim/open-source-radar/issues/558)
-- [Translate chapter 5 (first pull request) to Vietnamese](https://github.com/TanbirRamim/open-source-radar/issues/538)
-- [Translate chapter 5 (first pull request) to Polish](https://github.com/TanbirRamim/open-source-radar/issues/521)
-- [Translate chapter 2 (setup) to Serbian](https://github.com/TanbirRamim/open-source-radar/issues/520)
-- [Translate chapter 2 (setup) to Hindi](https://github.com/TanbirRamim/open-source-radar/issues/220)
-
-## [inveniosoftware/invenio-app-rdm](https://github.com/inveniosoftware/invenio-app-rdm)
-
-- [Incorrect caret icon alignment](https://github.com/inveniosoftware/invenio-app-rdm/issues/3382)
-- [Use large author list on request header](https://github.com/inveniosoftware/invenio-app-rdm/issues/3650)
-
-## [jaikaran109/51_Web_Projects](https://github.com/jaikaran109/51_Web_Projects)
-
-- [Add root README project table with live demo links + screenshots](https://github.com/jaikaran109/51_Web_Projects/issues/28)
-- [[04-Job-Application]: red focus outline + grey hover fail](https://github.com/jaikaran109/51_Web_Projects/issues/83)
-- [04-Job-Application: validation + success page + a11y](https://github.com/jaikaran109/51_Web_Projects/issues/58)
-- [Add dark mode toggle to 01,02,09,14,15,16](https://github.com/jaikaran109/51_Web_Projects/issues/39)
-- [Verify issue templates + PR template + add config.yml](https://github.com/jaikaran109/51_Web_Projects/issues/32)
-- [Fix MIT LICENSE year + holder + badge link](https://github.com/jaikaran109/51_Web_Projects/issues/33)
-- [Add reporting contact to CODE_OF_CONDUCT](https://github.com/jaikaran109/51_Web_Projects/issues/34)
-- [11-Square-Game: score + levels + touch support](https://github.com/jaikaran109/51_Web_Projects/issues/53)
-
-## [eizedev/pivotkit](https://github.com/eizedev/pivotkit)
-
-- [READMEs: drop the ECharts version from the prose](https://github.com/eizedev/pivotkit/issues/863)
-- [server types: consumer.ts has no @ts-expect-error rows](https://github.com/eizedev/pivotkit/issues/868)
-- [react: dismissedTips JSDoc describes entries cleanDismissed drops, misses -fields](https://github.com/eizedev/pivotkit/issues/498)
-- [cli: the draft -o check is written twice (local and remote suggest)](https://github.com/eizedev/pivotkit/issues/807)
-- [xlsx: reader.test.js imports pivotkit-react](https://github.com/eizedev/pivotkit/issues/879)
-- [test(cli): no guard that the lock's default heartbeat stays well inside lockStaleMs](https://github.com/eizedev/pivotkit/issues/1115)
-- [test: the workflows paths-ignore check flags "docs" in any string list](https://github.com/eizedev/pivotkit/issues/1139)
 
