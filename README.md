@@ -285,3 +285,4 @@ This list gets updated every day at midnight.
 - [chore(repo): automatically delete head branches is off, so merged branches pile up](https://github.com/flisk-sh/chat/issues/192)
 - [chore(repo): flisk-sh/chat has no GitHub topics, so it cannot be found in search](https://github.com/flisk-sh/chat/issues/178)
 
+kissterm - студент, изучаю Git и open-source
