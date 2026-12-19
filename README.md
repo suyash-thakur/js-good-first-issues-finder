@@ -4,11 +4,92 @@ This is a list of JavaScript repositories with good first issues for newcomers t
 
 This list gets updated every day at midnight.
 
-## [blixtrade/pump-fun-mcp](https://github.com/blixtrade/pump-fun-mcp)
+## [SerzhMelhior/mafia-formats](https://github.com/SerzhMelhior/mafia-formats)
 
-- [Report how many transactions wallet_trades could not read](https://github.com/blixtrade/pump-fun-mcp/issues/9)
-- [Replace the machine-specific path in the README Options block](https://github.com/blixtrade/pump-fun-mcp/issues/6)
-- [Add --version and read the server version from package.json](https://github.com/blixtrade/pump-fun-mcp/issues/3)
+- [scene2: decode the 0xAE50 raw script container (95% coverage)](https://github.com/SerzhMelhior/mafia-formats/issues/4)
+- [5ds: document or explicitly close the old v4/v11 files (98% coverage)](https://github.com/SerzhMelhior/mafia-formats/issues/6)
+- [vehicles_bin: inline the STCars level layout (95% coverage)](https://github.com/SerzhMelhior/mafia-formats/issues/5)
+- [zidle01.tbl: identify record and data-block meanings (65% coverage)](https://github.com/SerzhMelhior/mafia-formats/issues/3)
+- [playerpedia.def: confirm field semantics (70% coverage)](https://github.com/SerzhMelhior/mafia-formats/issues/2)
+- [4ds: identify frame type 39 used by zaclon01.4ds](https://github.com/SerzhMelhior/mafia-formats/issues/1)
+
+## [ttalkkaklab/social-flow](https://github.com/ttalkkaklab/social-flow)
+
+- [Document the tool denylist in the sample environment file](https://github.com/ttalkkaklab/social-flow/issues/672)
+- [Include the host and runtime in the bug report form](https://github.com/ttalkkaklab/social-flow/issues/673)
+- [Explain missing tools in the first-install guide without a fixed count](https://github.com/ttalkkaklab/social-flow/issues/670)
+- [Link setup-help reports to the rendered guides](https://github.com/ttalkkaklab/social-flow/issues/669)
+
+## [blowhorn-ai/tells](https://github.com/blowhorn-ai/tells)
+
+- [Capture Tells output in Social Browser](https://github.com/blowhorn-ai/tells/issues/82)
+- [Capture Tells output in Kameleo](https://github.com/blowhorn-ai/tells/issues/80)
+- [Capture Tells output in Incogniton](https://github.com/blowhorn-ai/tells/issues/79)
+- [Capture Tells output in Dolphin Anty](https://github.com/blowhorn-ai/tells/issues/78)
+- [Capture Tells output in Multilogin](https://github.com/blowhorn-ai/tells/issues/75)
+- [Capture Tells output in GoLogin](https://github.com/blowhorn-ai/tells/issues/76)
+- [Capture Tells output in AdsPower](https://github.com/blowhorn-ai/tells/issues/77)
+
+## [onemanorbit/ozerfly](https://github.com/onemanorbit/ozerfly)
+
+- [Add Wayland detection help text](https://github.com/onemanorbit/ozerfly/issues/20)
+- [Handle unparsable model replies gracefully](https://github.com/onemanorbit/ozerfly/issues/19)
+- [Add a built-in Gemini provider](https://github.com/onemanorbit/ozerfly/issues/17)
+- [Add a built-in Claude (Anthropic) provider](https://github.com/onemanorbit/ozerfly/issues/16)
+
+## [hpoenixf/fundlix](https://github.com/hpoenixf/fundlix)
+
+- [[Starter · Build] Show the unexplained amount in a plan comparison](https://github.com/hpoenixf/fundlix/issues/426)
+- [[Starter · Intermediate] Check the IVV expense citation with a keyboard](https://github.com/hpoenixf/fundlix/issues/421)
+- [[Starter · Docs] Help readers find a missing offline report](https://github.com/hpoenixf/fundlix/issues/422)
+- [[Starter · Easy] Show how premium dates trace back to a sample policy](https://github.com/hpoenixf/fundlix/issues/425)
+- [[Starter · Build] Compare two commute options without putting a price on time](https://github.com/hpoenixf/fundlix/issues/473)
+- [[Starter · Easy] Show the remaining annual deductible for a synthetic policy](https://github.com/hpoenixf/fundlix/issues/470)
+- [[Starter · Build] Compare one fixed-payment loan with and without an early principal payment](https://github.com/hpoenixf/fundlix/issues/455)
+- [[Starter · Build] Render conflicting research sources as an offline Markdown evidence note](https://github.com/hpoenixf/fundlix/issues/448)
+- [[Starter · Build] Let Deploy Doctor report on the offline CLI and Workspace separately](https://github.com/hpoenixf/fundlix/issues/447)
+- [[Starter · Build] Show which holdings drive ETF overlap in the local HTML report](https://github.com/hpoenixf/fundlix/issues/444)
+- [[Starter · Build] Verify a portable portfolio export against an independently saved manifest digest](https://github.com/hpoenixf/fundlix/issues/442)
+- [[Starter · Build] Look up one citation in a verified portable research report](https://github.com/hpoenixf/fundlix/issues/441)
+- [[Starter · Intermediate] Calculate statement cycle and due date from an explicit card rule](https://github.com/hpoenixf/fundlix/issues/458)
+- [[Starter · Intermediate] Calculate monthly deposits for one dated goal](https://github.com/hpoenixf/fundlix/issues/456)
+- [[Starter · Intermediate] Estimate a bond fund’s stated-duration sensitivity to a rate change](https://github.com/hpoenixf/fundlix/issues/452)
+- [[Starter · Intermediate] Compute time-weighted returns without counting deposits as gains](https://github.com/hpoenixf/fundlix/issues/451)
+- [[Starter · Intermediate] Report drawdown peak, trough and first recovery from supplied marks](https://github.com/hpoenixf/fundlix/issues/450)
+- [[Starter · Intermediate] Filter an offline Eval comparison to actionable changes](https://github.com/hpoenixf/fundlix/issues/446)
+- [[Starter · Intermediate] List common dates that can support an offline ETF return comparison](https://github.com/hpoenixf/fundlix/issues/445)
+- [[Starter · Intermediate] Export a 12-month cash-floor result as CSV](https://github.com/hpoenixf/fundlix/issues/443)
+- [[Starter · Easy] Compare monthly and annual subscriptions at the expected usage duration](https://github.com/hpoenixf/fundlix/issues/457)
+- [[Starter · Easy] Calculate emergency-cash runway after committed expenses](https://github.com/hpoenixf/fundlix/issues/454)
+- [[Starter · Easy] Compare old and new amounts at the same purchasing power](https://github.com/hpoenixf/fundlix/issues/453)
+- [[Starter · Easy] Convert ETF annual fee rates into estimated money amounts](https://github.com/hpoenixf/fundlix/issues/449)
+- [[Starter · Easy] Print an IVV fee citation as a self-contained source receipt](https://github.com/hpoenixf/fundlix/issues/440)
+- [[Starter · Easy] Keep the IVV evidence row selected when changing the site language](https://github.com/hpoenixf/fundlix/issues/439)
+- [[Starter · Build] Export just one chosen portfolio stress scenario](https://github.com/hpoenixf/fundlix/issues/407)
+- [[Starter · Build] Validate one ETF snapshot without running a comparison](https://github.com/hpoenixf/fundlix/issues/387)
+- [[Starter · Intermediate] Reject invalid Workspace ports before checking PostgreSQL](https://github.com/hpoenixf/fundlix/issues/386)
+- [[Starter · Docs] Show how to identify an old research source after editing its local file](https://github.com/hpoenixf/fundlix/issues/408)
+- [[Starter · Intermediate] Refuse undecodable ETF comparison files before producing a report](https://github.com/hpoenixf/fundlix/issues/406)
+- [[Starter · Docs] Document the offline Agent walkthrough for PowerShell](https://github.com/hpoenixf/fundlix/issues/385)
+- [[Starter · Intermediate] Make disjoint offline evaluation runs visibly incomparable](https://github.com/hpoenixf/fundlix/issues/357)
+
+## [d-kavinraja/openbridge](https://github.com/d-kavinraja/openbridge)
+
+- [Implement openbridge doctor diagnostic command](https://github.com/d-kavinraja/openbridge/issues/35)
+- [CI/test hygiene: complete syntax check, pin actions, split tests, add coverage](https://github.com/d-kavinraja/openbridge/issues/31)
+- [Fix terminal/UI edge cases (narrow box, mixed TTY streams, color depth)](https://github.com/d-kavinraja/openbridge/issues/30)
+
+## [blixtrade/memecoin-paper-trading](https://github.com/blixtrade/memecoin-paper-trading)
+
+- [Validate --slippage instead of silently changing it](https://github.com/blixtrade/memecoin-paper-trading/issues/14)
+- [Add a --version flag](https://github.com/blixtrade/memecoin-paper-trading/issues/8)
+- [Validate the count in "paper history [n]"](https://github.com/blixtrade/memecoin-paper-trading/issues/2)
+
+## [blixtrade/memecoin-alert-bot](https://github.com/blixtrade/memecoin-alert-bot)
+
+- [Add a --version flag to alert-bot](https://github.com/blixtrade/memecoin-alert-bot/issues/9)
+- [Move the .env loader into lib/ and support `export KEY=value` lines](https://github.com/blixtrade/memecoin-alert-bot/issues/6)
+- [Stop retrying Telegram and Discord requests that fail with a 4xx error](https://github.com/blixtrade/memecoin-alert-bot/issues/3)
 
 ## [blixtrade/pump-fun-tracker](https://github.com/blixtrade/pump-fun-tracker)
 
@@ -18,10 +99,11 @@ This list gets updated every day at midnight.
 - [Add a --version flag](https://github.com/blixtrade/pump-fun-tracker/issues/3)
 - [Reject bad or missing values for --min-dev-buy, --max-dev-buy and --limit](https://github.com/blixtrade/pump-fun-tracker/issues/2)
 
-## [blixtrade/pumpfun-discord-alerts](https://github.com/blixtrade/pumpfun-discord-alerts)
+## [blixtrade/pump-fun-mcp](https://github.com/blixtrade/pump-fun-mcp)
 
-- [Add --dry-run flag to preview alerts in stdout without posting to Discord](https://github.com/blixtrade/pumpfun-discord-alerts/issues/3)
-- [Reject unknown positional mode instead of silently falling back to launches](https://github.com/blixtrade/pumpfun-discord-alerts/issues/2)
+- [Replace the machine-specific path in the README Options block](https://github.com/blixtrade/pump-fun-mcp/issues/6)
+- [Report how many transactions wallet_trades could not read](https://github.com/blixtrade/pump-fun-mcp/issues/9)
+- [Add --version and read the server version from package.json](https://github.com/blixtrade/pump-fun-mcp/issues/3)
 
 ## [blixtrade/solana-memecoin-screener](https://github.com/blixtrade/solana-memecoin-screener)
 
@@ -30,42 +112,11 @@ This list gets updated every day at midnight.
 - [Document source differences, --dex matching and the --json row fields](https://github.com/blixtrade/solana-memecoin-screener/issues/10)
 - [Show the real match count in the header instead of the --limit count](https://github.com/blixtrade/solana-memecoin-screener/issues/3)
 
-## [blixtrade/memecoin-telegram-bot](https://github.com/blixtrade/memecoin-telegram-bot)
-
-- [Add --version flag to cli.js](https://github.com/blixtrade/memecoin-telegram-bot/issues/3)
-- [Gracefully handle empty launches list in /new command](https://github.com/blixtrade/memecoin-telegram-bot/issues/4)
-- [Add /curve <mint> and /bundles <mint> commands to reply()](https://github.com/blixtrade/memecoin-telegram-bot/issues/2)
-
-## [blixtrade/memecoin-alert-bot](https://github.com/blixtrade/memecoin-alert-bot)
-
-- [Add a --version flag to alert-bot](https://github.com/blixtrade/memecoin-alert-bot/issues/9)
-- [Move the .env loader into lib/ and support `export KEY=value` lines](https://github.com/blixtrade/memecoin-alert-bot/issues/6)
-- [Stop retrying Telegram and Discord requests that fail with a 4xx error](https://github.com/blixtrade/memecoin-alert-bot/issues/3)
-
-## [blixtrade/memecoin-paper-trading](https://github.com/blixtrade/memecoin-paper-trading)
-
-- [Validate --slippage instead of silently changing it](https://github.com/blixtrade/memecoin-paper-trading/issues/14)
-- [Add a --version flag](https://github.com/blixtrade/memecoin-paper-trading/issues/8)
-- [Validate the count in "paper history [n]"](https://github.com/blixtrade/memecoin-paper-trading/issues/2)
-
-## [blixtrade/memecoin-api](https://github.com/blixtrade/memecoin-api)
-
-- [Add createClient({ key, baseUrl, timeoutMs }) helper for bound defaults](https://github.com/blixtrade/memecoin-api/issues/11)
-- [Add retryAfter and toJSON() serialization to MemecoinApiError](https://github.com/blixtrade/memecoin-api/issues/12)
-
 ## [blixtrade/solana-whale-tracker](https://github.com/blixtrade/solana-whale-tracker)
 
 - [Reject passing both a token mint and --trending at the same time](https://github.com/blixtrade/solana-whale-tracker/issues/20)
 - [Bound the seen trade ID set in --watch mode so long runs stay flat in memory](https://github.com/blixtrade/solana-whale-tracker/issues/22)
 - [Report refresh failures on stderr in --watch --json mode](https://github.com/blixtrade/solana-whale-tracker/issues/18)
-
-## [d-kavinraja/openbridge](https://github.com/d-kavinraja/openbridge)
-
-- [Clean up /v1/models pagination/aliases and native relay headers/IDs](https://github.com/d-kavinraja/openbridge/issues/29)
-- [Implement openbridge doctor diagnostic command](https://github.com/d-kavinraja/openbridge/issues/35)
-- [CI/test hygiene: complete syntax check, pin actions, split tests, add coverage](https://github.com/d-kavinraja/openbridge/issues/31)
-- [Fix terminal/UI edge cases (narrow box, mixed TTY streams, color depth)](https://github.com/d-kavinraja/openbridge/issues/30)
-- [Clean up CLI argument parsing, help, and exit hygiene](https://github.com/d-kavinraja/openbridge/issues/26)
 
 ## [blixtrade/solana-wallet-tracker](https://github.com/blixtrade/solana-wallet-tracker)
 
@@ -73,10 +124,12 @@ This list gets updated every day at midnight.
 - [Keep tracking the other wallets when one fails during the startup history](https://github.com/blixtrade/solana-wallet-tracker/issues/5)
 - [Move wallet-list parsing into lib and test the --file format](https://github.com/blixtrade/solana-wallet-tracker/issues/6)
 
-## [blixtrade/memecoin-mcp-server](https://github.com/blixtrade/memecoin-mcp-server)
+## [blixtrade/pumpfun-discord-alerts](https://github.com/blixtrade/pumpfun-discord-alerts)
 
-- [Reject non-object JSON-RPC payloads locally with -32600 before calling upstream](https://github.com/blixtrade/memecoin-mcp-server/issues/14)
-- [Process trailing JSON-RPC message on stdin EOF without a final newline](https://github.com/blixtrade/memecoin-mcp-server/issues/13)
+- [Update USAGE string to include 'all' mode and bound the seen Set](https://github.com/blixtrade/pumpfun-discord-alerts/issues/12)
+- [Add --version / -v flag to cli.js](https://github.com/blixtrade/pumpfun-discord-alerts/issues/11)
+- [Add --dry-run flag to preview alerts in stdout without posting to Discord](https://github.com/blixtrade/pumpfun-discord-alerts/issues/3)
+- [Reject unknown positional mode instead of silently falling back to launches](https://github.com/blixtrade/pumpfun-discord-alerts/issues/2)
 
 ## [blixtrade/solana-rug-checker](https://github.com/blixtrade/solana-rug-checker)
 
@@ -85,32 +138,56 @@ This list gets updated every day at midnight.
 - [Add a --version flag](https://github.com/blixtrade/solana-rug-checker/issues/3)
 - [Respect --fail-on 0 and reject invalid --fail-on values](https://github.com/blixtrade/solana-rug-checker/issues/2)
 
-## [layer5io/docs](https://github.com/layer5io/docs)
+## [blixtrade/pumpfun-api](https://github.com/blixtrade/pumpfun-api)
 
-- [[UI] Navbar causes horizontal scroll overflow and search bar input overlaps icons between 900px and 1100px](https://github.com/layer5io/docs/issues/1390)
-- [Convert Images into Meshery Design.](https://github.com/layer5io/docs/issues/646)
-- [[Bug] Image not rendering correctly](https://github.com/layer5io/docs/issues/1207)
-- [[Docs] Convert Static Image to Meshery Design - 4](https://github.com/layer5io/docs/issues/794)
-- [[Docs] Convert Static Image to Meshery Design - 3](https://github.com/layer5io/docs/issues/793)
-- [Screen capture includes Grammarly](https://github.com/layer5io/docs/issues/543)
+- [Add baseUrl option and runtime MEMECOINAPI_URL lookup to call()](https://github.com/blixtrade/pumpfun-api/issues/14)
+- [Close the active reconnected socket when stream().close() is called](https://github.com/blixtrade/pumpfun-api/issues/13)
+- [Sync index.d.ts with timeoutMs, signal, and stream() reconnect options](https://github.com/blixtrade/pumpfun-api/issues/12)
 
-## [NotAFlightRisk/android-rom-compat](https://github.com/NotAFlightRisk/android-rom-compat)
+## [blixtrade/memecoin-telegram-bot](https://github.com/blixtrade/memecoin-telegram-bot)
 
-- ["Show more" on search drops keyboard focus back to the top](https://github.com/NotAFlightRisk/android-rom-compat/issues/285)
-- [The phone list filter needs the exact name, so "samsung s23" finds nothing](https://github.com/NotAFlightRisk/android-rom-compat/issues/284)
-- [Search finds nothing when a question has "the", "work" or "5G" in it](https://github.com/NotAFlightRisk/android-rom-compat/issues/283)
-- [Search gets ROM names typed as two words wrong, like "lineage os"](https://github.com/NotAFlightRisk/android-rom-compat/issues/282)
-- [Sitemap lastmod misses most changes to a page](https://github.com/NotAFlightRisk/android-rom-compat/issues/281)
-- [The Docker image doesn't send the same headers as the live site](https://github.com/NotAFlightRisk/android-rom-compat/issues/280)
-- [Search links 404 on a plain static host](https://github.com/NotAFlightRisk/android-rom-compat/issues/278)
-- [Old compare links and URLs with spaces get no useful suggestions](https://github.com/NotAFlightRisk/android-rom-compat/issues/277)
-- [Ten codename links go to the wrong phone](https://github.com/NotAFlightRisk/android-rom-compat/issues/276)
+- [Add --version flag to cli.js](https://github.com/blixtrade/memecoin-telegram-bot/issues/3)
+- [Gracefully handle empty launches list in /new command](https://github.com/blixtrade/memecoin-telegram-bot/issues/4)
+- [Add /curve <mint> and /bundles <mint> commands to reply()](https://github.com/blixtrade/memecoin-telegram-bot/issues/2)
+
+## [blixtrade/memecoin-api](https://github.com/blixtrade/memecoin-api)
+
+- [Reject null options cleanly in ep() instead of throwing TypeError](https://github.com/blixtrade/memecoin-api/issues/16)
+- [Add baseUrl option and runtime MEMECOINAPI_URL lookup to stream()](https://github.com/blixtrade/memecoin-api/issues/15)
+- [Add createClient({ key, baseUrl, timeoutMs }) helper for bound defaults](https://github.com/blixtrade/memecoin-api/issues/11)
+- [Add retryAfter and toJSON() serialization to MemecoinApiError](https://github.com/blixtrade/memecoin-api/issues/12)
 
 ## [AI-WorkDeck/aiworkdeck](https://github.com/AI-WorkDeck/aiworkdeck)
 
 - [GFI: #66 Quick-check runbook for contributors / 编辑器语言 Quick check 操作说明](https://github.com/AI-WorkDeck/aiworkdeck/issues/1081)
-- [GFI: Add a bilingual README for hello-evidence-plugin / 证据来源示例插件 README](https://github.com/AI-WorkDeck/aiworkdeck/issues/2020)
 - [GFI: Archive one internal doc into docs/dev-notes/ / 归档一篇内部笔记](https://github.com/AI-WorkDeck/aiworkdeck/issues/1079)
+
+## [jason5ng32/MyIP](https://github.com/jason5ng32/MyIP)
+
+- [Translate the README into your language](https://github.com/jason5ng32/MyIP/issues/415)
+- [Service Status: add a status page for a service you rely on](https://github.com/jason5ng32/MyIP/issues/513)
+- [Ad & Tracker Blocking Test: add a vendor the test doesn't cover yet](https://github.com/jason5ng32/MyIP/issues/514)
+- [Connectivity test: review the country list for where you live](https://github.com/jason5ng32/MyIP/issues/515)
+- [🇪🇸 Spanish (es) UI translation](https://github.com/jason5ng32/MyIP/issues/420)
+- [Connectivity test: add sites to an existing import list](https://github.com/jason5ng32/MyIP/issues/399)
+- [Connectivity test: add a country list for your country](https://github.com/jason5ng32/MyIP/issues/452)
+
+## [sharjeelfaiq/express-mongodb-starter](https://github.com/sharjeelfaiq/express-mongodb-starter)
+
+- [Don't return the deleted user from userService.deleteById, and remove unused updateUserByEmail](https://github.com/sharjeelfaiq/express-mongodb-starter/issues/133)
+- [Return a generic message for unexpected 500 errors in production](https://github.com/sharjeelfaiq/express-mongodb-starter/issues/162)
+- [Pin the JWT signing algorithm to HS256](https://github.com/sharjeelfaiq/express-mongodb-starter/issues/164)
+- [Remove unreachable checks after generateToken and createOtp](https://github.com/sharjeelfaiq/express-mongodb-starter/issues/118)
+- [Reject passwords longer than 72 bytes (bcrypt ignores the rest)](https://github.com/sharjeelfaiq/express-mongodb-starter/issues/160)
+
+## [AlaSQL/alasql](https://github.com/AlaSQL/alasql)
+
+- [`SHOW COLUMNS` & `ALTER TABLE ADD COLUMN` not working w/ IndexDB](https://github.com/AlaSQL/alasql/issues/1152)
+
+## [nextcloud/photos](https://github.com/nextcloud/photos)
+
+- [Open folder in Photos button](https://github.com/nextcloud/photos/issues/566)
+- [Ability to change main photo on album ](https://github.com/nextcloud/photos/issues/1593)
 
 ## [liberfree-org/liber](https://github.com/liberfree-org/liber)
 
@@ -126,154 +203,9 @@ This list gets updated every day at midnight.
 - [Translate Pride and Prejudice, chapter 1, into German](https://github.com/liberfree-org/liber/issues/26)
 - [Translate Pride and Prejudice, chapter 1, into French](https://github.com/liberfree-org/liber/issues/25)
 
-## [nolawi/codegrowth](https://github.com/nolawi/codegrowth)
+## [sandstorm-org/sandstorm](https://github.com/sandstorm-org/sandstorm)
 
-- [Give dependency counting its own test file, one case per manifest](https://github.com/nolawi/codegrowth/issues/219)
-- [Add unit tests for parseSemver and compareSemver](https://github.com/nolawi/codegrowth/issues/218)
-- [readme --decline: a broken .codegrowth.json error doesn't name the file](https://github.com/nolawi/codegrowth/issues/217)
-- [pyproject.toml: a dependency with extras makes the whole list count as 0](https://github.com/nolawi/codegrowth/issues/216)
-- [Cargo dependencies written as [dependencies.name] tables aren't counted](https://github.com/nolawi/codegrowth/issues/215)
-- [Add CODE_OF_CONDUCT and a support note](https://github.com/nolawi/codegrowth/issues/59)
-- [Find unreferenced files in Go and Rust](https://github.com/nolawi/codegrowth/issues/34)
-
-## [modjolt/modjolt](https://github.com/modjolt/modjolt)
-
-- [Windows: make HTTPie's new --curl command work in PowerShell](https://github.com/modjolt/modjolt/issues/28)
-- [Python apps: say it when the sandbox cannot read the app's Python](https://github.com/modjolt/modjolt/issues/27)
-- [Translation: the quick start in your language](https://github.com/modjolt/modjolt/issues/24)
-- [Add .NET: suggest how to restore, build and test a C# app](https://github.com/modjolt/modjolt/issues/23)
-- [Add PHP: suggest how to install and test a Composer app](https://github.com/modjolt/modjolt/issues/22)
-- [Windows: try ModJolt in PowerShell and list what breaks (no code)](https://github.com/modjolt/modjolt/issues/20)
-- [Windows: run one command in WSL2 and post what it says (no code)](https://github.com/modjolt/modjolt/issues/19)
-- [Wanted mod: newest entries first in jrnl](https://github.com/modjolt/modjolt/issues/16)
-- [Try a mod on a real Linux machine and tell us how it went (no code)](https://github.com/modjolt/modjolt/issues/15)
-- [Try the gravity demo in your browser and tell us how it runs (no code)](https://github.com/modjolt/modjolt/issues/14)
-- [Install: warn about the wrong Node.js when the app uses .nvmrc or .node-version](https://github.com/modjolt/modjolt/issues/13)
-- [Config: show a command instead of clearing it when no value is given](https://github.com/modjolt/modjolt/issues/11)
-- [Wanted mod: xxHash in CyberChef](https://github.com/modjolt/modjolt/issues/6)
-
-## [DahanItamar/DockNest](https://github.com/DahanItamar/DockNest)
-
-- [docs: add an "If an alert does not arrive" section to alerts.md](https://github.com/DahanItamar/DockNest/issues/352)
-- [docs: list the Change and Self-heal alert events in alerts.md](https://github.com/DahanItamar/DockNest/issues/409)
-
-## [ReduxISU/Redux_GUI](https://github.com/ReduxISU/Redux_GUI)
-
-- [Add GitHub and YouTube icons to the site footer](https://github.com/ReduxISU/Redux_GUI/issues/448)
-
-## [yolo-hipster/Encyclopedia-Automatica](https://github.com/yolo-hipster/Encyclopedia-Automatica)
-
-- [Write an entry: Hyperparameter](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/309)
-- [Write an entry: Recurrent Neural Network](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/307)
-- [Write an entry: Cellular automaton](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/305)
-- [Write an entry: Loss Function](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/301)
-- [Translate Activation function into Français](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/299)
-- [Write an entry: Le Chatelier's principle](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/293)
-- [Write an entry: Hidden Markov Model](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/279)
-- [Build an interactive demo: Large language model](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/269)
-- [Build an interactive demo: Graph neural network](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/268)
-- [Write an entry: Hallucination](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/267)
-- [Write an entry: Gradient Boosting](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/254)
-- [Write an entry: Turing machine](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/252)
-- [Write an entry: Benford's Law](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/239)
-- [Write an entry: Halting problem](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/247)
-- [Build an interactive demo: Cross validation](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/244)
-- [Write an entry: GPT](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/243)
-- [Write an entry: Doppler Effect](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/240)
-- [Write an entry: Monty Hall Problem](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/238)
-- [Write an entry: Simpson's Paradox](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/237)
-- [Translate Chemical equilibrium into Deutsch](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/58)
-- [Translate Attention mechanism into 日本語](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/48)
-- [Translate Attention mechanism into Italiano](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/47)
-- [Build an interactive demo: Rayleigh scattering](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/143)
-- [Build an interactive demo: Snells law](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/130)
-- [Build an interactive demo: Quantum error correction](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/109)
-- [Build an interactive demo: Attention mechanism](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/43)
-- [Write an entry: Few-Shot Learning](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/218)
-- [Write an entry: Expert System](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/215)
-- [Write an entry: Emergent Abilities](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/205)
-- [Write an entry: Dropout](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/171)
-- [Write an entry: Diffusion Model](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/167)
-- [Write an entry: Contrastive Learning](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/37)
-- [Write an entry: Context Window](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/36)
-- [Write an entry: Constitutional AI](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/35)
-- [Write an entry: Clustering](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/34)
-- [Build an interactive demo: Data augmentation](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/236)
-- [Build an interactive demo: Byte pair encoding](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/235)
-- [Write an entry: GAN (Generative Adversarial Network)](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/233)
-- [Write an entry: Bayesian Network](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/26)
-- [Write an entry: BERT](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/28)
-- [Write an entry: Bias-Variance Tradeoff](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/29)
-- [Write an entry: Chain-of-Thought Prompting](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/31)
-- [Write an entry: Chinese Room](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/32)
-- [Write an entry: Classification](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/33)
-- [Write an entry: Convolutional Neural Network](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/38)
-- [Translate Attention mechanism into Español](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/44)
-- [Translate Attention mechanism into Deutsch](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/45)
-- [Build an interactive demo: Banach tarski paradox](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/49)
-- [Translate Banach tarski paradox into Français](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/50)
-- [Translate Banach tarski paradox into Español](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/51)
-- [Translate Banach tarski paradox into Deutsch](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/52)
-- [Translate Banach tarski paradox into Português](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/53)
-- [Translate Banach tarski paradox into Italiano](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/54)
-- [Translate Banach tarski paradox into 日本語](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/55)
-- [Translate Chemical equilibrium into Français](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/56)
-- [Translate Chemical equilibrium into Español](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/57)
-- [Build an interactive demo: Richard feynman](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/96)
-- [Build an interactive demo: Quantum superposition](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/110)
-- [Write an entry: Decision Tree](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/132)
-- [Build an interactive demo: Adam optimizer](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/141)
-- [Build an interactive demo: Prisoners dilemma](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/142)
-- [Write an entry: Deep Learning](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/165)
-- [Write an entry: Dimensionality Reduction](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/169)
-- [Write an entry: Embedding](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/202)
-- [Build an interactive demo: Artificial general intelligence](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/203)
-- [Write an entry: Evolutionary Algorithm](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/206)
-- [Write an entry: Explainable AI](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/216)
-- [Write an entry: Fine-Tuning](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/224)
-- [Write an entry: Quantum entanglement](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/164)
-- [Write an entry: decoherence](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/162)
-- [Write an entry: Hilbert space](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/154)
-- [Write an entry: Yoshua Bengio](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/144)
-- [Write an entry: Gravitational lensing](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/118)
-- [Write an entry: Schelling's segregation model](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/117)
-- [Write an entry: Allen Brady](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/80)
-
-## [jason5ng32/MyIP](https://github.com/jason5ng32/MyIP)
-
-- [Translate the README into your language](https://github.com/jason5ng32/MyIP/issues/415)
-- [Service Status: add a status page for a service you rely on](https://github.com/jason5ng32/MyIP/issues/513)
-- [Ad & Tracker Blocking Test: add a vendor the test doesn't cover yet](https://github.com/jason5ng32/MyIP/issues/514)
-- [Connectivity test: review the country list for where you live](https://github.com/jason5ng32/MyIP/issues/515)
-- [🇪🇸 Spanish (es) UI translation](https://github.com/jason5ng32/MyIP/issues/420)
-- [Connectivity test: add sites to an existing import list](https://github.com/jason5ng32/MyIP/issues/399)
-- [Connectivity test: add a country list for your country](https://github.com/jason5ng32/MyIP/issues/452)
-
-## [sproutboat/sproutd](https://github.com/sproutboat/sproutd)
-
-- [sproutd stats: a live per-app view (memory, requests, wakes)](https://github.com/sproutboat/sproutd/issues/44)
-- [An unknown wrangler key makes a compiled app answer app not found](https://github.com/sproutboat/sproutd/issues/24)
-
-## [ITC-cloud-soft/biz-ai](https://github.com/ITC-cloud-soft/biz-ai)
-
-- [docs: 日本語 README for plugins/superagent-source](https://github.com/ITC-cloud-soft/biz-ai/issues/15)
-- [docs: 日本語 and 简体中文 README for plugins/completions](https://github.com/ITC-cloud-soft/biz-ai/issues/14)
-- [Try pnpm try:chat with your own Slack and tell us where you got stuck](https://github.com/ITC-cloud-soft/biz-ai/issues/12)
-- [Try pnpm demo in GitHub Codespaces or a Dev Container and tell us how it went](https://github.com/ITC-cloud-soft/biz-ai/issues/5)
-- [ci: run pnpm test and pnpm validate on pull requests (GitHub Actions)](https://github.com/ITC-cloud-soft/biz-ai/issues/4)
-- [docs: 日本語の README for examples/leave-requests](https://github.com/ITC-cloud-soft/biz-ai/issues/2)
-
-## [distronode-corporation/mcp-patchbay](https://github.com/distronode-corporation/mcp-patchbay)
-
-- [--help: list the short forms -h, help and -v in the usage text](https://github.com/distronode-corporation/mcp-patchbay/issues/52)
-- [README Development section: match CONTRIBUTING on test time and the Node version](https://github.com/distronode-corporation/mcp-patchbay/issues/53)
-
-## [Lennonhaha/fibemate](https://github.com/Lennonhaha/fibemate)
-
-- [test(fml-dsa): cover ACVP sigGen/sigVer through the public API](https://github.com/Lennonhaha/fibemate/issues/296)
-- [[Docs] randombytes.h calls itself a stub but is the real OS-backed RNG](https://github.com/Lennonhaha/fibemate/issues/345)
-- [build: pin npm, pip and image layers by hash (Pinned-Dependencies 8/10)](https://github.com/Lennonhaha/fibemate/issues/297)
-- [docs(doc-index): 更正 #256 的断言（生成器其实存在），并附编码扫描结论](https://github.com/Lennonhaha/fibemate/issues/257)
+- ["Organization settings" should be disabled if no organization is configured.](https://github.com/sandstorm-org/sandstorm/issues/3608)
 
 ## [neomjs/devindex](https://github.com/neomjs/devindex)
 
@@ -285,18 +217,108 @@ This list gets updated every day at midnight.
 - [Opening and minimizing the APP by clicking the icon in the system tray](https://github.com/nextcloud/talk-desktop/issues/2062)
 - [Add language/locale settings](https://github.com/nextcloud/talk-desktop/issues/1034)
 
+## [eizedev/pivotkit](https://github.com/eizedev/pivotkit)
+
+- [core: a narrow treemap tile cuts its label without "…"](https://github.com/eizedev/pivotkit/issues/890)
+- [test(cli): no guard that the lock's default heartbeat stays well inside lockStaleMs](https://github.com/eizedev/pivotkit/issues/1115)
+
 ## [nextcloud/tables](https://github.com/nextcloud/tables)
 
 - [Autoselect the only dropdown option for required fields](https://github.com/nextcloud/tables/issues/3296)
 - [Casesensitive frontend filter for text in selection columns](https://github.com/nextcloud/tables/issues/458)
 
-## [nextcloud/serverinfo](https://github.com/nextcloud/serverinfo)
+## [layer5io/layer5](https://github.com/layer5io/layer5)
 
-- [Title: PostgreSQL performance warning: 948,750 dead tuples after upgrading to Nextcloud 35.0.2 (AIO 15.0.2 Beta)](https://github.com/nextcloud/serverinfo/issues/1266)
+- [[HUGO] Improve text readability in the integrations section on small screens](https://github.com/layer5io/layer5/issues/8933)
+- [[HUGO] Fix navbar spacing and click behavior on small screens](https://github.com/layer5io/layer5/issues/8943)
+- [Pricing: subscription plans as a sticky row](https://github.com/layer5io/layer5/issues/7665)
+- [[hugo] Update outdated Docker branding assets across Layer5 website](https://github.com/layer5io/layer5/issues/8630)
+- [[UI]: Oversized GitHub octocat icon on "What is GitOps?" resource page](https://github.com/layer5io/layer5/issues/7963)
+- [[hugo] Enhance or replace the "Star the Repo" button](https://github.com/layer5io/layer5/issues/7859)
+- [[UI] Open Kanvas Designer and Operator preview images in a lightbox on click](https://github.com/layer5io/layer5/issues/8647)
+- [[Screenshots] Containerssh under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4876)
+- [[Screenshots] Cert Manager Crds under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4865)
+- [[Screenshots] Devstream under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4887)
+- [[Screenshots] Cloudevents under 'How it Works See It in Action' section](https://github.com/layer5io/layer5/issues/4869)
+- [[SEO] First Contentful Paint (FCP): gatsby-plugin-webpack-bundle-analyser-v2](https://github.com/layer5io/layer5/issues/6449)
+- [Community Membership paragraph alignment issue](https://github.com/layer5io/layer5/issues/8085)
+
+## [meshery/meshery.io](https://github.com/meshery/meshery.io)
+
+- [Fix Desktop Navigation Dropdown Background Styling in Light Mode](https://github.com/meshery/meshery.io/issues/3278)
+- [[UI/UX] Update outdated Docker branding assets across Meshery website](https://github.com/meshery/meshery.io/issues/3361)
+- [Layout shift happens in website navigation when page is loaded](https://github.com/meshery/meshery.io/issues/3486)
+- [Website: Consolidate duplicative and unused CSS](https://github.com/meshery/meshery.io/issues/896)
+- [[Bug] Copy Button Flickering on Hover](https://github.com/meshery/meshery.io/issues/2903)
+- [Fix Button Text Visibility and Contrast in Mailing List Cards on the MLH Page](https://github.com/meshery/meshery.io/issues/3260)
+- [[Accessibility] Catalog help cannot be opened with the keyboard](https://github.com/meshery/meshery.io/issues/3364)
 
 ## [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)
 
-- [i18n: translate the interview modes (plan/practice/debrief) to Portuguese (Brazil)](https://github.com/career-ops-hq/career-ops/issues/3408)
+- [refactor(providers): applicantstack, careerplug and hiringthing carry the same `cellText()`; move it to one module](https://github.com/career-ops-hq/career-ops/issues/9460)
 - [fix(tracker-addition): a score summary bulleted with `•` is not read](https://github.com/career-ops-hq/career-ops/issues/6754)
+- [docs(modes): two sentences in contacto and tracker say something different from what happens](https://github.com/career-ops-hq/career-ops/issues/9463)
+- [refactor(providers): four providers repeat the same "public named host" check; move it to one module](https://github.com/career-ops-hq/career-ops/issues/9461)
+- [test(validate-profile): the linked-profile checks also pass when the command fails](https://github.com/career-ops-hq/career-ops/issues/9458)
 - [refactor(providers): careerviet and itviec carry the same city lookup twice](https://github.com/career-ops-hq/career-ops/issues/6430)
+- [i18n: translate the interview modes (plan/practice/debrief) to Portuguese (Brazil)](https://github.com/career-ops-hq/career-ops/issues/3408)
+
+## [nextcloud/mail](https://github.com/nextcloud/mail)
+
+- [Dashboard widget icon not aligned with heading](https://github.com/nextcloud/mail/issues/8723)
+- [Received emails are not displayed under “All Inboxes”](https://github.com/nextcloud/mail/issues/14321)
+- [Drafts stay in "Drafts" folder when switching accounts](https://github.com/nextcloud/mail/issues/2511)
+- [Add 'cancel' button to discard draft](https://github.com/nextcloud/mail/issues/2492)
+- [Add "Reply-to" field to the Composer](https://github.com/nextcloud/mail/issues/743)
+- [Courier IMAP setup and Delete](https://github.com/nextcloud/mail/issues/740)
+- [Change Message-ID format](https://github.com/nextcloud/mail/issues/624)
+- [»Loading folder« should show the folder icon on top and the loading icon next to the text](https://github.com/nextcloud/mail/issues/315)
+- [»Retry« button on error views](https://github.com/nextcloud/mail/issues/314)
+
+## [sproutboat/sproutd](https://github.com/sproutboat/sproutd)
+
+- [sproutd stats: a live per-app view (memory, requests, wakes)](https://github.com/sproutboat/sproutd/issues/44)
+- [An unknown wrangler key makes a compiled app answer app not found](https://github.com/sproutboat/sproutd/issues/24)
+
+## [jargonsdev/jargons.dev](https://github.com/jargonsdev/jargons.dev)
+
+- [Code Quality: Remove commented `console.log` statements](https://github.com/jargonsdev/jargons.dev/issues/209)
+- [Code Quality: Fix CSS class typo - `transition-color` should be `transition-colors`](https://github.com/jargonsdev/jargons.dev/issues/212)
+
+## [WeWorker/WeWorker](https://github.com/WeWorker/WeWorker)
+
+- [[Docs]: 完善首次提交 Adapter 的贡献检查清单](https://github.com/WeWorker/WeWorker/issues/261)
+
+## [stdlib-js/stdlib](https://github.com/stdlib-js/stdlib)
+
+- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/17650)
+- [[RFC]: Improve doctests for complex number instances in documentation examples (tracking issue)](https://github.com/stdlib-js/stdlib/issues/8641)
+- [[RFC]: Improve doctests for complex number typed arrays in documentation examples (tracking issue)](https://github.com/stdlib-js/stdlib/issues/4833)
+- [[RFC]: Improve zero-dimensional ndarray creation in tests and examples](https://github.com/stdlib-js/stdlib/issues/16654)
+- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/17167)
+- [Fix broken Markdown link: http://www.gutenberg.org/files/3201/3201.txt](https://github.com/stdlib-js/stdlib/issues/17027)
+- [[RFC]: add tests to `@stdlib/dstructs/compact-adjacency-matrix`](https://github.com/stdlib-js/stdlib/issues/1330)
+- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/11936)
+- [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/misc/built_in_math_bugs.md](https://github.com/stdlib-js/stdlib/issues/17026)
+- [[RFC]: replace inline NaN generation with stdlib NaN constants in C source files (tracking issue)](https://github.com/stdlib-js/stdlib/issues/11743)
+- [Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/78e0cfd8b6c0429a443b07fd39fa9dd53bf44d23/lib/node_modules/%40stdlib/lapack/base/dgttrf/lib/base.js#L75](https://github.com/stdlib-js/stdlib/issues/17032)
+- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16911)
+- [[RFC]: Add C implementation for `@stdlib/stats/base/dists/beta/quantile`](https://github.com/stdlib-js/stdlib/issues/3433)
+- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16453)
+- [Fix JavaScript lint errors](https://github.com/stdlib-js/stdlib/issues/16470)
+
+## [cdxgen/cdxgen](https://github.com/cdxgen/cdxgen)
+
+- [[python] Automatic pip install is not working for python>=3.12 without wheel](https://github.com/cdxgen/cdxgen/issues/1531)
+- [Test the plugin in Cursor, Gemini CLI, Kiro and opencode](https://github.com/cdxgen/cdxgen/issues/4859)
+- [[cli] container image-based generator](https://github.com/cdxgen/cdxgen/issues/1699)
+- [Test the plugin in the Copilot CLI and app and open the awesome-copilot pull request](https://github.com/cdxgen/cdxgen/issues/4858)
+- [cdxgen server api enhancements](https://github.com/cdxgen/cdxgen/issues/592)
+- [cdxgen is missing from the OWASP production project list and the README OWASP logo is broken](https://github.com/cdxgen/cdxgen/issues/4847)
+- [[pnpm] capture requiresBuild and hasBin attributes](https://github.com/cdxgen/cdxgen/issues/802)
+
+## [nextcloud/circles](https://github.com/nextcloud/circles)
+
+- ["occ circles:membership --output json ..." ignores output option and just shows plain output](https://github.com/nextcloud/circles/issues/1592)
+- [Typo in `circles:check` error message](https://github.com/nextcloud/circles/issues/1808)
 
