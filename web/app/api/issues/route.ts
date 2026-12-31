@@ -51,8 +51,20 @@ export async function GET(request: NextRequest) {
     const q = searchParams.get("q");
     const popularity = searchParams.get("popularity");
     const activity = searchParams.get("activity");
-    const page = Number(searchParams.get("page") || "1");
-    const per_page = Math.min(Number(searchParams.get("per_page") || "30"), 50);
+    const page = Number(searchParams.get("page") ?? "1");
+    const requestedPerPage = Number(searchParams.get("per_page") ?? "30");
+    if (!Number.isSafeInteger(page) || page < 1 ||
+        !Number.isSafeInteger(requestedPerPage) || requestedPerPage < 1) {
+      return NextResponse.json(
+        { error: "page and per_page must be positive integers" },
+        { status: 400 }
+      );
+    }
+    const per_page = Math.min(requestedPerPage, 50);
+    const offset = (page - 1) * per_page;
+    if (!Number.isSafeInteger(offset) || !Number.isSafeInteger(offset + per_page)) {
+      return NextResponse.json({ error: "Pagination offset is too large" }, { status: 400 });
+    }
     let issues: LocalIssue[] = [];
 
     // Fetch remote JSON as primary source
@@ -210,7 +222,7 @@ export async function GET(request: NextRequest) {
     // Sort and paginate locally, return minimal shape
     const result = issues
       .sort((a, b) => new Date(b.updated_at).getTime() - new Date(a.updated_at).getTime())
-      .slice((page - 1) * per_page, (page - 1) * per_page + per_page)
+      .slice(offset, offset + per_page)
       .map((i) => ({
         id: i.id,
         title: i.title,
